@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:58:12.249Z",
+  "generatedAt": "2026-12-02T23:15:37.043Z",
   "windowDays": 90,
   "events": [
     {
@@ -29,7 +29,7 @@
         "https://www.meetup.com/wordpress-meetup-nashik/events/fkctktyjcqbjc/"
       ],
       "firstSeen": "2026-10-22T05:15:10.780Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -62,7 +62,7 @@
         "https://www.meetup.com/wordpress-meetup-nashik/events/fkctktykccbfc/"
       ],
       "firstSeen": "2026-10-25T15:44:23.212Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -95,7 +95,7 @@
         "https://www.meetup.com/wordpress-meetup-nashik/events/fkctktykcdbkc/"
       ],
       "firstSeen": "2026-11-30T10:26:28.050Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -130,7 +130,7 @@
         "1827808"
       ],
       "firstSeen": "2026-11-26T09:57:07.347Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -167,7 +167,7 @@
         "1820895"
       ],
       "firstSeen": "2026-11-23T09:37:13.837Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
@@ -203,12 +203,47 @@
         "1793796"
       ],
       "firstSeen": "2026-11-05T08:20:56.507Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
       "linkStatus": "ok",
       "description": "VYOM Edition 1 (2026–27) — Official Event Overview & Guidelines VYOM Edition 1 (2026–27) is a premier National-Level Software Hackathon & Hardware–Software Project Expo organized by the Government College of Engineering, Chhatrapati Sambhajinagar (GECCS) in association with the Center of Excellence (CoE) – TSSIP and the Ankur Incubation Center Foundation (AICF) . Designed as a flagship two-pillar innovation festival, VYOM brings together India’s sharpest student builders across two distinct flagship events : Event 1: The 12-Hour National Software Hackathon — An intensive, high-stakes software development sprint across four specialized software domains. Event 2: The National Hardware & Softw…"
+    },
+    {
+      "id": "unstop:62e677143026",
+      "name": "Webverse 2026",
+      "type": "hackathon",
+      "mode": "in-person",
+      "lane": "maharashtra",
+      "start": "2026-12-16T08:15:00.000Z",
+      "end": "2026-12-16T08:15:00.000Z",
+      "deadline": "2026-12-07T18:29:00.000Z",
+      "city": "Pune",
+      "venue": "Vishwakarma Institute of Technology, Kondhwa, Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Vishwakarma Institute Of Technology, Pune",
+      "themes": [
+        "Web Development"
+      ],
+      "url": "https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
+      "sourceUrl": "https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1837898"
+      ],
+      "firstSeen": "2026-12-02T23:15:37.043Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
+      "status": "active",
+      "travelNote": "Check if round 1 is online",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "WEBVERSE '26: AI Assisted Web Development Hackathon Imagine. Build. Beyond. Overview of the event: Get ready for WEBVERSE '26. An exclusive event for First Year students. The one day Ai assisted web development hackathon. organized by SESA (Software Engineering Students Association) at VITPune. Whether you're a total beginner or a seasoned coder, grab a team and spend an unforgettable day turning fresh ideas into a live web prototype. No prior hackathon experience needed ''just bring your enthusiasm!'' Key details: Date: Wednesday, 9 December 2026 Time : 9:00 AM to 6:00 PM Venue: VITPune, Kondhwa, Building-B, Software Department Who can join : First-year students only Team size: 2-4 members…"
     },
     {
       "id": "unstop:593274f12acf",
@@ -239,49 +274,12 @@
         "1800622"
       ],
       "firstSeen": "2026-11-24T11:29:57.978Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
       "linkStatus": "ok",
       "description": "Event Overview: Codathon 14.0 brings a fresh, marine-inspired adventure designed to test creativity, logic, and problem-solving skills through light-hearted challenges. Instead of high-pressure competition, participants navigate interesting logical obstacles and surface with clever solutions. Philosophy: This event addresses a growing concern: many rely on LLMs to write code, which degenerates problem-solving skills and logical thinking. Programming has always been about integrating science, engineering, coding, logic, and willingness to struggle through ideas. We want to create a space where participants can genuinely test their abilities. Participation: Individual event only. Participants…"
-    },
-    {
-      "id": "unstop:577b7bf6b5bd",
-      "name": "Smart Mobility Innovation Challenge 2026",
-      "type": "hackathon",
-      "mode": "in-person",
-      "lane": "maharashtra",
-      "start": "2026-12-18T15:54:00.000Z",
-      "end": "2026-12-18T15:54:00.000Z",
-      "deadline": "2026-12-17T18:30:00.000Z",
-      "city": "Pune",
-      "venue": "AIT",
-      "state": "Maharashtra",
-      "country": "India",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "Army Institute of technology, Pune",
-      "prize": "₹10,000 · ₹7,000",
-      "themes": [
-        "Artificial Intelligence",
-        "IoT Engineerig"
-      ],
-      "url": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
-      "sourceUrl": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1836830"
-      ],
-      "firstSeen": "2026-12-01T17:58:12.249Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
-      "status": "active",
-      "travelNote": "Check if round 1 is online",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "Event Details: Venue : Army Institute of Technology (AIT), Pune Organised by : EV Club, Information Technology Student Society (ITSS) and IEEE AIT Student Branch About the Challenge: How will we move tomorrow? The Smart Mobility Innovation Challenge 2026 invites students to answer that question with practical, innovative solutions to real mobility problems. The challenge covers electric mobility, EV charging infrastructure, battery monitoring, traffic management and intelligent transportation. Bring together your skills in software, electronics, mechanics, data and design, and turn an idea into a working demonstration. Objective: To encourage students to develop innovative and practical mob…"
     },
     {
       "id": "unstop:bb59f2210a2e",
@@ -312,12 +310,49 @@
         "1820851"
       ],
       "firstSeen": "2026-11-23T09:37:13.837Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
       "linkStatus": "ok",
       "description": "Hack the Hardware – National Hardware Innovation Challenge Ideas are only the beginning. The real challenge lies in engineering them into working solutions. HACK THE HARDWARE is a national-level hardware innovation challenge organised as part of TECHNEX 2026 , the 20th edition of the annual technical festival of St. Vincent Pallotti College of Engineering & Technology, Nagpur. The competition brings together students, hardware enthusiasts, makers, and aspiring engineers to tackle real-world engineering problems through practical implementation, rapid prototyping, and system integration. Unlike conventional coding competitions, this challenge focuses on building tangible solutions by combini…"
+    },
+    {
+      "id": "unstop:f12d2b3b3bb2",
+      "name": "Smart Mobility Innovation Challenge 2026",
+      "type": "hackathon",
+      "mode": "in-person",
+      "lane": "maharashtra",
+      "start": "2026-12-21T15:56:00.000Z",
+      "end": "2026-12-21T15:56:00.000Z",
+      "deadline": "2026-12-17T18:30:00.000Z",
+      "city": "Pune",
+      "venue": "AIT",
+      "state": "Maharashtra",
+      "country": "India",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Army Institute of technology, Pune",
+      "prize": "₹10,000 · ₹7,000",
+      "themes": [
+        "Artificial Intelligence",
+        "IoT Engineerig"
+      ],
+      "url": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
+      "sourceUrl": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1836830"
+      ],
+      "firstSeen": "2026-12-01T17:58:12.249Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
+      "status": "active",
+      "travelNote": "Check if round 1 is online",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Event Details: Venue : Army Institute of Technology (AIT), Pune Organised by : EV Club, Information Technology Student Society (ITSS) and IEEE AIT Student Branch About the Challenge: How will we move tomorrow? The Smart Mobility Innovation Challenge 2026 invites students to answer that question with practical, innovative solutions to real mobility problems. The challenge covers electric mobility, EV charging infrastructure, battery monitoring, traffic management and intelligent transportation. Bring together your skills in software, electronics, mechanics, data and design, and turn an idea into a working demonstration. Objective: To encourage students to develop innovative and practical mob…"
     },
     {
       "id": "unstop:ac30a4458390",
@@ -349,7 +384,7 @@
         "1771952"
       ],
       "firstSeen": "2026-11-07T07:40:22.685Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
@@ -384,7 +419,7 @@
         "1786992"
       ],
       "firstSeen": "2026-11-01T07:58:14.804Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -420,7 +455,7 @@
         "1755564"
       ],
       "firstSeen": "2026-10-22T05:15:10.780Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -456,7 +491,7 @@
         "1788753"
       ],
       "firstSeen": "2026-11-06T08:24:01.322Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -492,7 +527,7 @@
         "1772406"
       ],
       "firstSeen": "2026-10-27T06:42:30.487Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -526,7 +561,7 @@
         "feaf6d51a5ba4774acf1ccaaa1d4b789"
       ],
       "firstSeen": "2026-10-31T07:25:08.668Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -562,7 +597,7 @@
         "1792152"
       ],
       "firstSeen": "2026-11-17T09:39:46.099Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
@@ -599,7 +634,7 @@
         "1798677"
       ],
       "firstSeen": "2026-11-07T07:40:22.685Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
@@ -633,7 +668,7 @@
         "409173af22ac40d5aecb47ea06886ab3"
       ],
       "firstSeen": "2026-11-01T07:58:14.804Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -670,7 +705,7 @@
         "1806016"
       ],
       "firstSeen": "2026-11-20T08:59:53.943Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
@@ -706,7 +741,7 @@
         "1772235"
       ],
       "firstSeen": "2026-11-10T08:45:30.026Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -714,14 +749,14 @@
       "description": "Overview HackNova is a national-level hackathon that brings together innovators, developers, and technology enthusiasts from across India to solve real-world problems. It provides participants with a platform to brainstorm, design, and develop innovative solutions in domains such as Artificial Intelligence (AI), Web3, the Internet of Things (IoT), HealthTech, environmental innovation, and education. HackNova encourages creativity, teamwork, and experiential learning, empowering participants to transform their ideas into practical solutions that create a meaningful impact on society, industry, and the environment. More than just a competition, HackNova is a launchpad for India's future innov…"
     },
     {
-      "id": "unstop:c3c5b7d06dc7",
+      "id": "unstop:36ee8eb1d1cb",
       "name": "VYTRON'26 Hackathon",
       "type": "hackathon",
       "mode": "online",
       "lane": "online",
-      "start": "2026-12-01T18:30:00.000Z",
-      "end": "2026-12-01T18:30:00.000Z",
-      "deadline": "2026-12-01T18:30:00.000Z",
+      "start": "2026-12-03T18:30:00.000Z",
+      "end": "2026-12-03T18:30:00.000Z",
+      "deadline": "2026-12-03T18:30:00.000Z",
       "cost": "free",
       "costLabel": "Free",
       "host": "Droidecks",
@@ -739,7 +774,7 @@
         "1786652"
       ],
       "firstSeen": "2026-11-06T08:24:01.322Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -753,7 +788,7 @@
       "lane": "online",
       "start": "2026-12-04T12:30:00.000Z",
       "end": "2026-12-04T12:30:00.000Z",
-      "deadline": "2026-12-02T18:30:00.000Z",
+      "deadline": "2026-12-03T09:30:00.000Z",
       "cost": "free",
       "costLabel": "Free",
       "host": "AltairX Tech",
@@ -770,7 +805,7 @@
         "1829639"
       ],
       "firstSeen": "2026-11-27T10:00:51.470Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -805,7 +840,7 @@
         "1805946"
       ],
       "firstSeen": "2026-11-12T08:45:14.711Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -837,7 +872,7 @@
         "1822884"
       ],
       "firstSeen": "2026-11-22T08:39:50.096Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -869,43 +904,11 @@
         "1824377"
       ],
       "firstSeen": "2026-11-23T09:37:13.837Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "Overview AgentX is a national-level idea hackathon designed to challenge participants to imagine and design the AI agents of the future. Participants will take on the role of innovators and product thinkers to design practical AI agents that solve real problems and improve everyday life. No coding or building is required, just a clear, creative and practical idea. Objective: Encourage creative thinking around AI agents. Develop problem-solving skills for real-world challenges. Explore how AI agents can plan, use tools and take actions to reach goals. Enhance strategic thinking, product ideation and presentation skills. Promote responsible and human-centric AI innovation. Eligibility: Open t…"
-    },
-    {
-      "id": "unstop:697a610b90cd",
-      "name": "CodeClash: The November Nexus 2026",
-      "type": "hackathon",
-      "mode": "online",
-      "lane": "online",
-      "start": "2026-12-06T16:30:00.000Z",
-      "end": "2026-12-06T16:30:00.000Z",
-      "deadline": "2026-12-03T18:30:00.000Z",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "Lets Code Community",
-      "prize": "₹5,000 · ₹3,000",
-      "themes": [
-        "Software Development",
-        "Quizzes & Treasure Hunt"
-      ],
-      "url": "https://unstop.com/hackathons/codeclash-the-november-nexus-2026-lets-code-community-1775207",
-      "sourceUrl": "https://unstop.com/hackathons/codeclash-the-november-nexus-2026-lets-code-community-1775207",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1775207"
-      ],
-      "firstSeen": "2026-10-25T02:53:54.940Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
-      "status": "active",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "CodeClash: The November Nexus 2026 A National-Level Coding Competition by Let's Code Get ready for another exciting edition of CodeClash! After witnessing participation from over 20,000 students across previous editions, Let's Code Community is bringing back The November Nexus — a competitive platform to test your technical knowledge, problem-solving skills, and coding abilities. Event Details: Event Dates: 05 – 06 December 2026 Participation: Individual Eligibility: Open to students and professionals from all academic backgrounds Total Cash Prizes: ₹12,000 Rewards: Cash prizes, certificates, and recognition Competition Structure Round 1: Foundations Round (MCQ) Date: 05 December 2026 Topic…"
     },
     {
       "id": "unstop:9a3858031fe4",
@@ -933,7 +936,7 @@
         "1799281"
       ],
       "firstSeen": "2026-11-08T07:50:10.000Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -965,7 +968,7 @@
         "1792025"
       ],
       "firstSeen": "2026-11-05T08:20:56.507Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -997,7 +1000,7 @@
         "1818490"
       ],
       "firstSeen": "2026-11-19T09:18:03.176Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1026,7 +1029,7 @@
         "65d42f71b14f4e4b810d3eac1e14ac5a"
       ],
       "firstSeen": "2026-11-22T08:39:50.096Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1058,42 +1061,40 @@
         "1828890"
       ],
       "firstSeen": "2026-11-26T09:57:07.347Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "Agentic AI Hackathon 2026 Build Intelligent. Think Autonomous. Innovate Beyond Limits. Welcome to the Agentic AI Hackathon 2026, an online innovation challenge organised by Proton Solutions! Artificial Intelligence is rapidly evolving beyond traditional chatbots into intelligent systems capable of reasoning, planning, decision-making, tool usage, and autonomous task execution. The Agentic AI Hackathon 2026 aims to encourage students, developers, researchers, and AI enthusiasts to explore this emerging field by developing innovative, practical, and intelligent AI-powered agents. Participants will have the opportunity to design, develop, and demonstrate Agentic AI solutions that address real-…"
     },
     {
-      "id": "unstop:2bd5aa4806d4",
-      "name": "Genisys",
+      "id": "devfolio:db6a8fd69863",
+      "name": "CTF CICADA 2026",
       "type": "hackathon",
       "mode": "online",
       "lane": "online",
-      "start": "2026-12-09T18:30:00.000Z",
-      "end": "2026-12-09T18:30:00.000Z",
-      "deadline": "2026-12-09T18:30:00.000Z",
+      "start": "2026-12-10T06:30:00.000Z",
+      "end": "2027-01-10T18:29:00.000Z",
+      "deadline": "2026-12-10T06:30:00.000Z",
       "cost": "free",
       "costLabel": "Free",
-      "host": "Malaviya National Institute of Technology (MNIT), Jaipur",
       "themes": [
-        "Agentic AI Engineer",
-        "AI Engineering"
+        "No Restrictions"
       ],
-      "url": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
-      "sourceUrl": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+      "url": "https://ctf-cicada26.devfolio.co/",
+      "sourceUrl": "https://ctf-cicada26.devfolio.co/",
       "sources": [
-        "unstop"
+        "devfolio"
       ],
       "sourceIds": [
-        "1833609"
+        "f70d5bcd5515445b82f0f5342157b20a"
       ],
-      "firstSeen": "2026-12-01T17:58:12.249Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "firstSeen": "2026-12-02T23:15:37.043Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
-      "description": "Don’t Just Build AI. Build AI That Acts. Organized by Entrepreneurship Cell, MNIT Jaipur as part of E-Summit ’27, GENISYS is a national-level innovation platform bringing together student developers, AI enthusiasts, researchers and aspiring entrepreneurs to build the next generation of intelligent, action-oriented AI systems. The hackathon challenges participants to move beyond traditional AI applications and create Agentic AI systems capable of reasoning, planning, interacting with tools and APIs, executing multi-step workflows, using context and memory, and validating outcomes. The Competition Journey Round 1 – Online Qualification Teams will participate in the online qualification proces…"
+      "description": "CTF CICADA 2026 – Capture The Flag Organised by IEEE Student Branch & IET On Campus, BIT Mesra Get ready to enter the world of cryptic clues, hidden messages, ciphers, and challenging puzzles! CTF CICADA 2026 brings back our Capture The Flag competition with an entirely new experience inspired by Cicada 3301, the mysterious internet puzzle phenomenon that captivated thousands of people worldwide. This year, we are moving beyond the traditional Jeopardy-style CTF format and introducing an Alternate Reality Game (ARG)-style experience. Participants will navigate through 30 levels, each presenting a trail of clues that must be deciphered to unlock the next stage. Whether you enjoy cryptography…"
     },
     {
       "id": "unstop:b7abcde0a9ef",
@@ -1121,7 +1122,7 @@
         "1828497"
       ],
       "firstSeen": "2026-11-26T09:57:07.347Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1150,7 +1151,7 @@
         "c84b90d65eff4ae083366fc1cc549e81"
       ],
       "firstSeen": "2026-10-29T07:35:37.233Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1187,7 +1188,7 @@
         "1828678"
       ],
       "firstSeen": "2026-11-26T09:57:07.347Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1219,11 +1220,43 @@
         "1817824"
       ],
       "firstSeen": "2026-11-27T10:00:51.470Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "Registration Step: PromptWars x NEXORA: [https://hack2skill.com/event/promptwars-x-nexora/registration?utm_source=hack2skill&utm_medium=homepage] You all have to first register on the link given above and then register on Unstop otherwise the registration will not be counted. About the Organization NEXORA is a student-led community focused on empowering aspiring professionals and innovators through opportunities in Artificial Intelligence, career development, hackathons, and technology-driven events. It aims to promote practical learning, collaboration, and innovation among students. About the Event PromptWars X NEXORA is an online, one-day AI-powered hackathon that brings together students…"
+    },
+    {
+      "id": "unstop:d91cf34b892d",
+      "name": "CodeClash: The November Nexus 2026",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2026-12-13T16:30:00.000Z",
+      "end": "2026-12-13T16:30:00.000Z",
+      "deadline": "2026-12-03T18:30:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Lets Code Community",
+      "prize": "₹5,000 · ₹3,000",
+      "themes": [
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "url": "https://unstop.com/hackathons/codeclash-the-november-nexus-2026-lets-code-community-1775207",
+      "sourceUrl": "https://unstop.com/hackathons/codeclash-the-november-nexus-2026-lets-code-community-1775207",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1775207"
+      ],
+      "firstSeen": "2026-10-25T02:53:54.940Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
+      "status": "active",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "CodeClash: The November Nexus 2026 A National-Level Coding Competition by Let's Code Get ready for another exciting edition of CodeClash! After witnessing participation from over 20,000 students across previous editions, Let's Code Community is bringing back The November Nexus — a competitive platform to test your technical knowledge, problem-solving skills, and coding abilities. Event Details: Participation: Individual Eligibility: Open to students and professionals from all academic backgrounds Total Cash Prizes: ₹12,000 Rewards: Cash prizes, certificates, and recognition Competition Structure Round 1: Foundations Round (MCQ) Topics Covered: Data Structures and Algorithms Operating System…"
     },
     {
       "id": "unstop:d29e64265303",
@@ -1250,7 +1283,7 @@
         "1811349"
       ],
       "firstSeen": "2026-11-18T08:58:47.522Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1282,7 +1315,7 @@
         "1829921"
       ],
       "firstSeen": "2026-11-27T10:00:51.470Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1314,78 +1347,11 @@
         "1829674"
       ],
       "firstSeen": "2026-11-27T10:00:51.470Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
-      "description": "About the Hackathon Welcome to the Agentic AI Development Hackathon 2026 , organised by Proton Solutions ! This hackathon challenges participants to explore the potential of Agentic Artificial Intelligence through hands-on development, innovation, and problem-solving. Registered participants will receive a starter AI Agent source file via email. Their task is to analyse the provided agent, understand its architecture and existing capabilities, and further develop, enhance, or extend its functionalities to create a more efficient, intelligent, and capable AI-powered solution. Participants are encouraged to demonstrate their technical skills, creativity, problem-solving abilities, and underst…"
-    },
-    {
-      "id": "unstop:8358c7a500e3",
-      "name": "CodeAstra India 2026 – National Hackathon",
-      "type": "hackathon",
-      "mode": "online",
-      "lane": "online",
-      "start": "2026-12-14T04:30:20.000Z",
-      "end": "2026-12-14T04:30:20.000Z",
-      "deadline": "2026-12-02T09:30:13.000Z",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "WeCodeCoders",
-      "prize": "1st Rank",
-      "themes": [
-        "Full Stack Development",
-        "Software Development",
-        "Agentic AI Engineer"
-      ],
-      "url": "https://unstop.com/hackathons/codeastra-india-2026-national-hackathon-wecodecoders-1791313",
-      "sourceUrl": "https://unstop.com/hackathons/codeastra-india-2026-national-hackathon-wecodecoders-1791313",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1791313"
-      ],
-      "firstSeen": "2026-11-04T07:54:03.136Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
-      "status": "active",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "Join the official group for information and updates: https://chat.whatsapp.com/KrM6QMUJxAg4t54WXPUCnF About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary .xyz domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 3–14 December 2026 Mode: Completely online Team size: 1–4 members Registration fee: Absolutely free Tracks: Agentic AI Join the official WhatsApp group for participation details, announcements and impo…"
-    },
-    {
-      "id": "unstop:6d36b93af9b2",
-      "name": "CodeCrafters India 2026 - National Hackathon",
-      "type": "hackathon",
-      "mode": "online",
-      "lane": "online",
-      "start": "2026-12-14T16:38:33.000Z",
-      "end": "2026-12-14T16:38:33.000Z",
-      "deadline": "2026-12-02T13:00:00.000Z",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "HackWithPune",
-      "prize": "Winner",
-      "themes": [
-        "Agentic AI Engineer",
-        "Full Stack Development",
-        "Software Development",
-        "Quizzes & Treasure Hunt"
-      ],
-      "url": "https://unstop.com/hackathons/codecrafters-india-2026-national-hackathon-hackwithpune-1792826",
-      "sourceUrl": "https://unstop.com/hackathons/codecrafters-india-2026-national-hackathon-hackwithpune-1792826",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1792826"
-      ],
-      "firstSeen": "2026-11-04T07:54:03.136Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
-      "status": "active",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "Join the official WhatsApp group for info: https://chat.whatsapp.com/BenPFJ0YCHOC92abpMqy34 Benefits and Opportunities Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every eligible participant: One complimentary .xyz domain and .cv domain Every eligible participant: Verifiable digital certificate Every eligible participant: $100 in Inkloom AI credits Every eligible participant: $500 in Adaption platform credits Rewards and benefits: 100+ recipients across the hackathon Format: Hackathon Date: 3 December — 14 December 2026 No.of Rounds: 3 Mode: Completely online Team size: 1–6 members Registration fee: free Rules Participants must submit original work within the d…"
+      "description": "AI Agent Development & Enhancement Hackathon 2026 Organised by Proton Solutions About the Hackathon Welcome to the AI Agent Development & Enhancement Hackathon 2026 , organised by Proton Solutions! This hackathon provides an opportunity for students, developers, programmers and AI enthusiasts to explore Agentic AI through practical development and innovation. Participants will receive a starter AI Agent source code file through email. Their task is to understand how the existing agent works, identify areas for improvement and enhance it by adding new features and capabilities. The main goal is to transform the provided AI Agent into a smarter, more efficient and more powerful solution. Part…"
     },
     {
       "id": "unstop:6bd2230c4028",
@@ -1412,7 +1378,7 @@
         "1824394"
       ],
       "firstSeen": "2026-11-23T09:37:13.837Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1443,42 +1409,11 @@
         "1837449"
       ],
       "firstSeen": "2026-12-01T17:58:12.249Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "About Zero-G Hacks Zero-G Hacks is a free, beginner-friendly 72-hour online 3D modeling and additive manufacturing (3D printing) hackathon for students ages 13+. Built around CAD engineering, slicing optimization, and design-for-manufacturing (DfAM), this competition allows anyone with a computer to participate—no physical 3D printer required! Important: Official Registration & Project Submission All participants and teams must register and submit their final projects on our official Devpost page: https://zero-g-hack.devpost.com/ Join our official Discord community for the live theme reveal and team formation: https://discord.gg/TrfrcR64dY Timeline & Format (Pacific Time / PST) • Secret The…"
-    },
-    {
-      "id": "unstop:aff6adee8f2f",
-      "name": "Nexora AI – National AI & Innovation Hackathon 2026",
-      "type": "hackathon",
-      "mode": "online",
-      "lane": "online",
-      "start": "2026-12-15T03:36:16.000Z",
-      "end": "2026-12-15T03:36:16.000Z",
-      "deadline": "2026-12-01T22:07:16.000Z",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "PSIT College of Engineering (PSITcoe), Kanpur, Uttar Pradesh",
-      "prize": "1",
-      "themes": [
-        "Artificial Intelligence"
-      ],
-      "url": "https://unstop.com/hackathons/nexora-ai-national-ai-innovation-hackathon-2026-psit-college-of-engineering-psitcoe-kanpur-uttar-pradesh-1812323",
-      "sourceUrl": "https://unstop.com/hackathons/nexora-ai-national-ai-innovation-hackathon-2026-psit-college-of-engineering-psitcoe-kanpur-uttar-pradesh-1812323",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1812323"
-      ],
-      "firstSeen": "2026-11-25T10:18:03.119Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
-      "status": "active",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "Innovate. Develop. Transform the Future. Where Ideas Become Innovation. Where Innovation Becomes Reality. NEXORA AI 2026 is an online national-level technology and innovation hackathon designed to bring together creative thinkers, aspiring developers, technology enthusiasts, and student innovators from across India. The hackathon challenges participants to identify real-world problems and transform their ideas into meaningful digital solutions using Artificial Intelligence, modern software technologies, and emerging innovations. Whether you are an aspiring AI developer, programmer, designer, entrepreneur, or first-time innovator, this is your opportunity to showcase your creativity, technic…"
     },
     {
       "id": "unstop:e87a22565ee4",
@@ -1505,11 +1440,42 @@
         "1825938"
       ],
       "firstSeen": "2026-11-25T10:18:03.119Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "AI coding agents are powerful until they hit the same build, dependency, or runtime error for the third session in a row and burn tokens re-debugging it from scratch. CoMemor is a fast-growing, local-first Model Context Protocol (MCP) server ( npx comemor , freshly launched v1.1.0) that equips AI coding agents including Cursor, Claude Desktop & Code, VS Code + Copilot, Windsurf, and Google Antigravity with deterministic, repository-scoped engineering memory powered by SHA-256 error fingerprinting, SQLite FTS5 lexical search, automated secret redaction, and prompt-injection quarantine. The CoMemor Contributor Challenge invites developers, AI builders, and open-source enthusiasts to ship real…"
+    },
+    {
+      "id": "unstop:58c2c06e1e70",
+      "name": "Odisha Energy Innovation Challenge & Hackathon 2027",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2026-12-15T18:29:00.000Z",
+      "end": "2026-12-15T18:29:00.000Z",
+      "deadline": "2026-12-15T18:29:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "PanIIT Alumni India",
+      "themes": [
+        "Machine Learning Engineering",
+        "Applied AI"
+      ],
+      "url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
+      "sourceUrl": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1836876"
+      ],
+      "firstSeen": "2026-12-02T23:15:37.043Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
+      "status": "active",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "PanIIT Alumni India, in collaboration with the Energy Department, Government of Odisha, invites you to the Odisha Energy Innovation Challenge & Hackathon 2027, part of the PanIIT Odisha Summit 2027. Build AI/ML solutions for real challenges faced by Odisha's power sector, from demand forecasting and smart meter analytics to power theft detection, transformer maintenance, rooftop solar adoption and consumer grievance systems. The Hackathon Journey: Stage 1 - Concept : Choose your challenge and submit your concept pitch by 15 December 2026 Stage 2 - Build : Develop, train and demonstrate a working prototype, 16 December 2026 to 3 January 2027 Finals : Shortlisted teams present live online dem…"
     },
     {
       "id": "devfolio:e75b81614ac0",
@@ -1534,7 +1500,7 @@
         "819bd7bcedf34639aa2f1ac9444265f8"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1567,7 +1533,7 @@
         "1794522"
       ],
       "firstSeen": "2026-11-05T08:20:56.507Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1600,7 +1566,7 @@
         "1823739"
       ],
       "firstSeen": "2026-11-23T09:37:13.837Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1632,7 +1598,7 @@
         "1795775"
       ],
       "firstSeen": "2026-11-06T08:24:01.322Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1664,11 +1630,43 @@
         "1826567"
       ],
       "firstSeen": "2026-11-25T10:18:03.119Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "Join the official group for information and updates : https://chat.whatsapp.com/BKtkoqkr84cFEWVgHT4OhQ Benefits and Opportunities : Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary .xyz domain and .cv domain Every eligible participant: Verifiable digital certificate Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon Hackathon Dates: 8th December 10AM – 19 December 10AM Mode: Completely online Team size: 1–4 members Registration Fee: Free Tracks: Agentic AI, Full-Stack Product Engineering Rules Participants must s…"
+    },
+    {
+      "id": "unstop:0a8e0a3d6e08",
+      "name": "Protocol-03",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2026-12-19T12:31:00.000Z",
+      "end": "2026-12-19T12:31:00.000Z",
+      "deadline": "2026-12-12T18:29:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Code Variant",
+      "prize": "Winner",
+      "themes": [
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "url": "https://unstop.com/hackathons/protocol-03-code-variant-1836910",
+      "sourceUrl": "https://unstop.com/hackathons/protocol-03-code-variant-1836910",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1836910"
+      ],
+      "firstSeen": "2026-12-02T23:15:37.043Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
+      "status": "active",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Protocol 03 — National Level Hackathon Your idea is only the beginning. Following the successful completion of our previous two hackathons, Code Variant presents Protocol 03 — a national-level hackathon that challenges innovation, technical execution, problem-solving and adaptability. Protocol 03 is an open-innovation hackathon. Participants have complete freedom to identify a problem of their choice and develop a meaningful technological solution. There are no predefined problem statements, mandatory presentation templates or restrictions on technology stacks. But there's something different this time. Round 2 features a classified surprise element that challenges the conventional hackatho…"
     },
     {
       "id": "unstop:93a9ef1b5782",
@@ -1695,7 +1693,7 @@
         "1829467"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1730,7 +1728,7 @@
         "1773120"
       ],
       "firstSeen": "2026-10-24T06:19:25.299Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1762,7 +1760,7 @@
         "1820868"
       ],
       "firstSeen": "2026-11-23T09:37:13.837Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1794,7 +1792,7 @@
         "1826157"
       ],
       "firstSeen": "2026-11-24T11:29:57.978Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1826,7 +1824,7 @@
         "1777639"
       ],
       "firstSeen": "2026-10-30T07:39:10.647Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1858,7 +1856,7 @@
         "1830923"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1890,11 +1888,42 @@
         "1805107"
       ],
       "firstSeen": "2026-11-13T08:37:17.077Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "About the Opportunity Tired of trying to build the next unicorn startup? Good. Welcome to Bad Ideas Only , hosted by Hoollow. This is a satirical, 100% online pitch competition where your only goal is to invent the absolute worst, most over-engineered, and utterly useless tech product possible. We don't want real solutions; we want chaotic system architectures, terrible business models, and AI-generated mockups for a problem that doesn't exist. No manual coding is required. Bring your best prompt engineering skills, generate a hilarious pitch deck, and sell your terrible idea to our panel of \"investors\" with absolute, deadpan confidence. Join Whatsapp Community: https://chat.whatsapp.com/CO…"
+    },
+    {
+      "id": "unstop:089139892c32",
+      "name": "National Research & Cloud Innovation Challenge Season 4 by 3SVK — Powered by Adaption Labs | 4.9K+ Registrations",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2026-12-20T18:29:00.000Z",
+      "end": "2026-12-20T18:29:00.000Z",
+      "deadline": "2026-12-08T12:22:39.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Jawaharlal Nehru Technological University (JNTUH), Hyderabad",
+      "prize": "$100",
+      "themes": [
+        "Cloud Engineering"
+      ],
+      "url": "https://unstop.com/hackathons/cloud-innovation-challenge-jawaharlal-nehru-technological-university-jntuh-hyderabad-1652247",
+      "sourceUrl": "https://unstop.com/hackathons/cloud-innovation-challenge-jawaharlal-nehru-technological-university-jntuh-hyderabad-1652247",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1652247"
+      ],
+      "firstSeen": "2026-10-22T05:15:10.780Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
+      "status": "active",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Powered By: 3SVK- “National Research & Cloud Innovation Challenge Season 4 by 3SVK | Adaption Labs ” Hosted by 3SVK Ecosystem Platform Following an incredible response with over 4,800+ registered builders across previous cohorts, the 3SVK ecosystem continues to scale. Season 3 evaluation and code audit workflows have concluded, and final results and merit listings are being processed for announcement. You can continue visiting the Season 3 Official Portal for ongoing updates, results, and upcoming ISBN compendium distribution details. Meanwhile, Season 4 Early Registration & Orientation is officially LIVE! Builders can now register early on Unstop to secure their spot in our upcoming cohort…"
     },
     {
       "id": "unstop:ea1337a0c812",
@@ -1921,11 +1950,43 @@
         "1823604"
       ],
       "firstSeen": "2026-11-24T11:29:57.978Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "Adaptics is an open innovation hackathon organized by MnM (Technology Partner- Adaption Labs, .cv, .xyz) , bringing together individuals who are passionate about technology, the hackathon encourages participants to explore challenges across diverse domains, including healthcare for the elderly, agricultural supply chain management, global carbon emission reduction, and the application of Artificial Intelligence in rural development and economic empowerment . Participants are also free to identify problems beyond these suggested domains and propose their own innovative solutions. For all updates join Whatsapp Group: https://chat.whatsapp.com/FcImRJZMxITKreWgKMjxNn Adaptics is structured into…"
+    },
+    {
+      "id": "unstop:4777b630a758",
+      "name": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2026-12-23T13:07:00.000Z",
+      "end": "2026-12-23T13:07:00.000Z",
+      "deadline": "2026-12-15T18:30:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Ofpeople Foundation",
+      "prize": "₹10,000 · ₹6,000",
+      "themes": [
+        "Model Training & Evaluation",
+        "Agentic AI Engineer"
+      ],
+      "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
+      "sourceUrl": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1840412"
+      ],
+      "firstSeen": "2026-12-02T23:15:37.043Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
+      "status": "active",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Anyone can demo an AI agent once. Engineers prove it works, with data and evals. This hackathon is about building an agent and measuring it. This is a free, fully online national hackathon by OfEd, an initiative of OfPeople Foundation, a non-profit. Teams pick one real problem statement, build an agent with tools, memory and guardrails, write a small eval set, measure it, improve it, and show the before-and-after score in 48 hours. Based on OfEd's new book Agent Engineering: Data, Evals & Optimisation (coming soon on OfEd). Why Join ₹25,000 in cash prizes, plus special prizes for the best Tamil/Indic-language agent and the best social-impact agent. A certificate from OfEd for every team tha…"
     },
     {
       "id": "unstop:b3a56ecaaf12",
@@ -1951,7 +2012,7 @@
         "1820870"
       ],
       "firstSeen": "2026-11-22T08:39:50.096Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1982,7 +2043,7 @@
         "1821912"
       ],
       "firstSeen": "2026-11-22T08:39:50.096Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2013,7 +2074,7 @@
         "1811493"
       ],
       "firstSeen": "2026-11-16T08:28:31.361Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2044,7 +2105,7 @@
         "1820502"
       ],
       "firstSeen": "2026-11-24T11:29:57.978Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2078,7 +2139,7 @@
         "1817749"
       ],
       "firstSeen": "2026-11-19T09:18:03.176Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2110,7 +2171,7 @@
         "1817737"
       ],
       "firstSeen": "2026-11-19T09:18:03.176Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2140,7 +2201,7 @@
         "1836017"
       ],
       "firstSeen": "2026-11-30T10:26:28.050Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2171,7 +2232,7 @@
         "1814814"
       ],
       "firstSeen": "2026-11-20T08:59:53.943Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2203,7 +2264,7 @@
         "1827866"
       ],
       "firstSeen": "2026-11-26T09:57:07.347Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2234,7 +2295,7 @@
         "1746846"
       ],
       "firstSeen": "2026-10-22T05:15:10.780Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2266,7 +2327,7 @@
         "1828645"
       ],
       "firstSeen": "2026-11-27T10:00:51.470Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2296,7 +2357,7 @@
         "1821473"
       ],
       "firstSeen": "2026-11-24T11:29:57.978Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2327,73 +2388,75 @@
         "1826250"
       ],
       "firstSeen": "2026-11-25T10:18:03.119Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "Ba Global Innovatex 2027 is a global innovation and technology challenge powered by Bharat Academix, bringing together students, developers, researchers, innovators, designers, entrepreneurs, and technology enthusiasts to develop innovative solutions for real-world problems. The competition provides participants with an opportunity to transform ideas into practical, scalable, and impactful solutions using emerging technologies such as Artificial Intelligence, Generative AI, Machine Learning, Data Science, Cybersecurity, Web and Mobile Technologies, Cloud Computing, Internet of Things, Blockchain, Automation, and other emerging technologies. Join Whatsapp Group: https://chat.whatsapp.com/Cjb…"
     },
     {
-      "id": "unstop:c1d2014c9334",
-      "name": "Shaastra Programming Contest 2027",
+      "id": "unstop:5f2ef65d619b",
+      "name": "Winter Data Science Hackathon",
       "type": "hackathon",
       "mode": "online",
       "lane": "online",
-      "start": "2027-01-04T06:31:00.000Z",
-      "end": "2027-01-04T06:31:00.000Z",
-      "deadline": "2026-12-02T14:30:00.000Z",
+      "start": "2027-01-03T18:29:00.000Z",
+      "end": "2027-01-03T18:29:00.000Z",
+      "deadline": "2027-01-03T06:30:00.000Z",
       "cost": "free",
       "costLabel": "Free",
-      "host": "Indian Institute of Technology (IIT), Madras",
+      "host": "Gradient Learnings",
+      "prize": "₹30,000 · ₹15,000",
       "themes": [
-        "Software Development",
-        "Quizzes & Treasure Hunt"
+        "Data Analysis",
+        "Business Intelligence"
       ],
-      "url": "https://unstop.com/hackathons/shaastra-programming-contest-2027-iit-madras-1782685",
-      "sourceUrl": "https://unstop.com/hackathons/shaastra-programming-contest-2027-iit-madras-1782685",
+      "url": "https://unstop.com/hackathons/winter-data-science-hackathon-gradient-learnings-1839499",
+      "sourceUrl": "https://unstop.com/hackathons/winter-data-science-hackathon-gradient-learnings-1839499",
       "sources": [
         "unstop"
       ],
       "sourceIds": [
-        "1782685"
+        "1839499"
       ],
-      "firstSeen": "2026-10-29T07:35:37.233Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "firstSeen": "2026-12-02T23:15:37.043Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
-      "description": "Get ready for SPC '27, IIT Madras’s premier competitive programming showdown with a prize pool worth Rs.1,30,000! Test your algorithmic skills, solve complex coding puzzles, and compete against top minds to take home the Code Champion title. Step into the arena, prove your technical finesse, and claim your victory. Are you up for the challenge? The event will consist of 2 rounds : Online prelims will be conducted as a rated contest on Codechef Criteria for Finals: As the event is division based, we will consider the problems common for all divisions as the selection criteria for Finals. This includes Last n problems present in the problem page visible for Div 2,3,4 participants and All n pr…"
+      "description": "This is a build-and-analysis-focused data analytics hackathon designed for students, aspiring analysts, data professionals, and problem-solvers who want to turn raw data into meaningful insights and actionable recommendations. [Mandatory] Join the WhatsApp Group for All Hackathon Updates & Details: https://chat.whatsapp.com/IEYTXWSTrzN5jDT06woXt6?s=cl&p=a&iam=2 On 02nd January participants will work with a real-world dataset provided by the organizers and perform an end-to-end data analysis by: Understanding the business problem and dataset. Cleaning, transforming, and preparing the data. Exploring patterns, trends, and relationships. Performing quantitative and statistical analysis. Buildi…"
     },
     {
-      "id": "unstop:6777081bd69b",
-      "name": "Pixels To Prognosis",
+      "id": "unstop:be23d4519575",
+      "name": "HackTheFuture Hackathon",
       "type": "hackathon",
       "mode": "online",
       "lane": "online",
-      "start": "2027-01-04T12:31:00.000Z",
-      "end": "2027-01-04T12:31:00.000Z",
-      "deadline": "2026-12-02T18:30:00.000Z",
+      "start": "2027-01-04T04:31:20.000Z",
+      "end": "2027-01-04T04:31:20.000Z",
+      "deadline": "2026-12-23T07:30:00.000Z",
       "cost": "free",
       "costLabel": "Free",
-      "host": "Indian Institute of Technology (IIT), Madras",
-      "prize": "₹35,000",
+      "host": "BuildX",
+      "prize": "First Runner Up",
       "themes": [
-        "Computer Vision"
+        "Agentic AI Engineer",
+        "Full Stack Development"
       ],
-      "url": "https://unstop.com/hackathons/pixels-to-prognosis-iit-madras-1781358",
-      "sourceUrl": "https://unstop.com/hackathons/pixels-to-prognosis-iit-madras-1781358",
+      "url": "https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918",
+      "sourceUrl": "https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918",
       "sources": [
         "unstop"
       ],
       "sourceIds": [
-        "1781358"
+        "1839918"
       ],
-      "firstSeen": "2026-10-28T07:14:38.645Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "firstSeen": "2026-12-02T23:15:37.043Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
-      "description": "About the Event Gliomas are among the most aggressive brain tumours, and outlining them accurately on MRI is central to diagnosis, surgical planning and treatment monitoring. Doing it by hand is slow, and different radiologists often draw the boundaries differently. Pixels to Prognosis asks you to build an AI system that does this automatically. Using multimodal brain MRI scans, your model has to locate a glioma and separate it into its three subregions: active (enhancing) tumour, necrotic core, and surrounding edema. The event combines neuroscience, MRI physics and computer vision. You’ll need more than a model with a good leaderboard score. You’ll also need to understand what the scans sh…"
+      "description": "Join the official group for information and updates : https://chat.whatsapp.com/IPe6kh3agfVAtr6eAqi9BN Benefits and Opportunities : Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary .xyz domain and .cv domain Every eligible participant: Verifiable digital certificate Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon Hackathon Dates: 25th December 2026 – 4th January 2027 Mode: Completely online Team size: 1–4 members Registration Fee: Free Tracks: Agentic AI, Full-Stack Product Engineering Rules Participants must…"
     },
     {
       "id": "unstop:eb0643be6d2d",
@@ -2421,11 +2484,11 @@
         "1838869"
       ],
       "firstSeen": "2026-12-01T17:58:12.249Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
-      "description": "Build the Exact Software Replica Hosted by haX.baby | Online, Worldwide | Solo or Teams (1–3 Builders) Most hackathons ask you to invent a pitch deck. Clone Hackathon tests pure product engineering and design craft: you receive one real, existing software application as your problem statement and rebuild it cleanly from scratch — pixel-accurate UI, working workflows, state persistence, keyboard shortcuts, and edge-case polish. How the Two Rounds Work Round 1: Idea Submission & Builder Profile Shortlisting Deadline: 30 December 2026 What to submit: Your architectural replication plan and tech stack breakdown alongside your GitHub profile, portfolio, or shipped live projects. Shortlist Announ…"
+      "description": "Build the Exact Software Replica - Official Website Hosted by haX.baby | Online, Worldwide | Solo or Teams (1–3 Builders) Must Join - WhatsApp Discord Most hackathons ask you to invent a pitch deck. Clone Hackathon tests pure product engineering and design craft: you receive one real, existing software application as your problem statement and rebuild it cleanly from scratch — pixel-accurate UI, working workflows, state persistence, keyboard shortcuts, and edge-case polish. How the Two Rounds Work Round 1: Idea Submission & Builder Profile Shortlisting Deadline: 30 December 2026 What to submit: Your architectural replication plan and tech stack breakdown alongside your GitHub profile, portf…"
     },
     {
       "id": "unstop:1b4802f77ddc",
@@ -2454,7 +2517,7 @@
         "1830705"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2486,7 +2549,7 @@
         "1832178"
       ],
       "firstSeen": "2026-11-29T09:14:07.265Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2517,7 +2580,7 @@
         "1837448"
       ],
       "firstSeen": "2026-12-01T17:58:12.249Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2549,7 +2612,7 @@
         "1811016"
       ],
       "firstSeen": "2026-11-15T08:18:28.933Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2580,7 +2643,7 @@
         "1831784"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2611,7 +2674,7 @@
         "1817757"
       ],
       "firstSeen": "2026-11-19T09:18:03.176Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2642,7 +2705,7 @@
         "1794889"
       ],
       "firstSeen": "2026-11-05T08:20:56.507Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2673,7 +2736,7 @@
         "1827472"
       ],
       "firstSeen": "2026-11-26T09:57:07.347Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2705,7 +2768,7 @@
         "1776729"
       ],
       "firstSeen": "2026-11-14T07:55:30.689Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2737,7 +2800,7 @@
         "1759619"
       ],
       "firstSeen": "2026-11-02T08:05:34.343Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2768,7 +2831,7 @@
         "1826401"
       ],
       "firstSeen": "2026-11-25T10:18:03.119Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2799,7 +2862,7 @@
         "1730263"
       ],
       "firstSeen": "2026-11-07T07:40:22.685Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2830,7 +2893,7 @@
         "1761846"
       ],
       "firstSeen": "2026-11-12T08:45:14.711Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2866,7 +2929,7 @@
         "1831394"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2902,7 +2965,7 @@
         "1831393"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2938,7 +3001,7 @@
         "1831390"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2973,7 +3036,7 @@
         "1831389"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3008,7 +3071,7 @@
         "1831381"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3044,7 +3107,7 @@
         "1735451"
       ],
       "firstSeen": "2026-11-09T08:33:38.473Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3076,7 +3139,7 @@
         "1802090"
       ],
       "firstSeen": "2026-12-01T17:58:12.249Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3107,7 +3170,7 @@
         "1803074"
       ],
       "firstSeen": "2026-11-10T08:45:30.026Z",
-      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "lastVerified": "2026-12-02T23:16:10.100Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3406,6 +3469,72 @@
       "description": "About LightHouse: LightHouse is an international, online hackathon for builders of agentic AI. Over several weeks, teams design and ship autonomous AI agents that plan, reason, use tools, and take action to solve real-world problems. Whether you’re a student, a developer, or an early-stage founder, this is your chance to build, get noticed, and win. Mandatory for Registration: Registration is complete only when all team members do of the following: Fill the Profile Review Form: https://tally.so/r/1Wd0MM Prizes: ₹10,000 in cash prizes ₹5,00,000 in kind (credits, tools, mentorship, perks, and opportunities from partners) Eligibility: Open to participants worldwide (students, professionals, an…",
       "stale": false,
       "archiveNote": "No longer listed at the source"
+    },
+    {
+      "id": "unstop:6777081bd69b",
+      "name": "Pixels To Prognosis",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2027-01-04T12:31:00.000Z",
+      "end": "2027-01-04T12:31:00.000Z",
+      "deadline": "2026-12-02T18:30:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Indian Institute of Technology (IIT), Madras",
+      "prize": "₹35,000",
+      "themes": [
+        "Computer Vision"
+      ],
+      "url": "https://unstop.com/hackathons/pixels-to-prognosis-iit-madras-1781358",
+      "sourceUrl": "https://unstop.com/hackathons/pixels-to-prognosis-iit-madras-1781358",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1781358"
+      ],
+      "firstSeen": "2026-10-28T07:14:38.645Z",
+      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "status": "closed",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "About the Event Gliomas are among the most aggressive brain tumours, and outlining them accurately on MRI is central to diagnosis, surgical planning and treatment monitoring. Doing it by hand is slow, and different radiologists often draw the boundaries differently. Pixels to Prognosis asks you to build an AI system that does this automatically. Using multimodal brain MRI scans, your model has to locate a glioma and separate it into its three subregions: active (enhancing) tumour, necrotic core, and surrounding edema. The event combines neuroscience, MRI physics and computer vision. You’ll need more than a model with a good leaderboard score. You’ll also need to understand what the scans sh…",
+      "stale": false,
+      "archiveNote": "Registration closed"
+    },
+    {
+      "id": "unstop:c1d2014c9334",
+      "name": "Shaastra Programming Contest 2027",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2027-01-04T06:31:00.000Z",
+      "end": "2027-01-04T06:31:00.000Z",
+      "deadline": "2026-12-02T14:30:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Indian Institute of Technology (IIT), Madras",
+      "themes": [
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "url": "https://unstop.com/hackathons/shaastra-programming-contest-2027-iit-madras-1782685",
+      "sourceUrl": "https://unstop.com/hackathons/shaastra-programming-contest-2027-iit-madras-1782685",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1782685"
+      ],
+      "firstSeen": "2026-10-29T07:35:37.233Z",
+      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "status": "closed",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Get ready for SPC '27, IIT Madras’s premier competitive programming showdown with a prize pool worth Rs.1,30,000! Test your algorithmic skills, solve complex coding puzzles, and compete against top minds to take home the Code Champion title. Step into the arena, prove your technical finesse, and claim your victory. Are you up for the challenge? The event will consist of 2 rounds : Online prelims will be conducted as a rated contest on Codechef Criteria for Finals: As the event is division based, we will consider the problems common for all divisions as the selection criteria for Finals. This includes Last n problems present in the problem page visible for Div 2,3,4 participants and All n pr…",
+      "stale": false,
+      "archiveNote": "Registration closed"
     },
     {
       "id": "unstop:c24aa60c0689",
@@ -3731,6 +3860,110 @@
       "archiveNote": "Registration closed"
     },
     {
+      "id": "unstop:aff6adee8f2f",
+      "name": "Nexora AI – National AI & Innovation Hackathon 2026",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2026-12-15T03:36:16.000Z",
+      "end": "2026-12-15T03:36:16.000Z",
+      "deadline": "2026-12-01T22:07:16.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "PSIT College of Engineering (PSITcoe), Kanpur, Uttar Pradesh",
+      "prize": "1",
+      "themes": [
+        "Artificial Intelligence"
+      ],
+      "url": "https://unstop.com/hackathons/nexora-ai-national-ai-innovation-hackathon-2026-psit-college-of-engineering-psitcoe-kanpur-uttar-pradesh-1812323",
+      "sourceUrl": "https://unstop.com/hackathons/nexora-ai-national-ai-innovation-hackathon-2026-psit-college-of-engineering-psitcoe-kanpur-uttar-pradesh-1812323",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1812323"
+      ],
+      "firstSeen": "2026-11-25T10:18:03.119Z",
+      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "status": "closed",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Innovate. Develop. Transform the Future. Where Ideas Become Innovation. Where Innovation Becomes Reality. NEXORA AI 2026 is an online national-level technology and innovation hackathon designed to bring together creative thinkers, aspiring developers, technology enthusiasts, and student innovators from across India. The hackathon challenges participants to identify real-world problems and transform their ideas into meaningful digital solutions using Artificial Intelligence, modern software technologies, and emerging innovations. Whether you are an aspiring AI developer, programmer, designer, entrepreneur, or first-time innovator, this is your opportunity to showcase your creativity, technic…",
+      "stale": false,
+      "archiveNote": "Registration closed"
+    },
+    {
+      "id": "unstop:6d36b93af9b2",
+      "name": "CodeCrafters India 2026 - National Hackathon",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2026-12-14T16:38:33.000Z",
+      "end": "2026-12-14T16:38:33.000Z",
+      "deadline": "2026-12-02T13:00:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "HackWithPune",
+      "prize": "Winner",
+      "themes": [
+        "Agentic AI Engineer",
+        "Full Stack Development",
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "url": "https://unstop.com/hackathons/codecrafters-india-2026-national-hackathon-hackwithpune-1792826",
+      "sourceUrl": "https://unstop.com/hackathons/codecrafters-india-2026-national-hackathon-hackwithpune-1792826",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1792826"
+      ],
+      "firstSeen": "2026-11-04T07:54:03.136Z",
+      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "status": "closed",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Join the official WhatsApp group for info: https://chat.whatsapp.com/BenPFJ0YCHOC92abpMqy34 Benefits and Opportunities Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every eligible participant: One complimentary .xyz domain and .cv domain Every eligible participant: Verifiable digital certificate Every eligible participant: $100 in Inkloom AI credits Every eligible participant: $500 in Adaption platform credits Rewards and benefits: 100+ recipients across the hackathon Format: Hackathon Date: 3 December — 14 December 2026 No.of Rounds: 3 Mode: Completely online Team size: 1–6 members Registration fee: free Rules Participants must submit original work within the d…",
+      "stale": false,
+      "archiveNote": "Registration closed"
+    },
+    {
+      "id": "unstop:8358c7a500e3",
+      "name": "CodeAstra India 2026 – National Hackathon",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2026-12-14T04:30:20.000Z",
+      "end": "2026-12-14T04:30:20.000Z",
+      "deadline": "2026-12-02T09:30:13.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "WeCodeCoders",
+      "prize": "1st Rank",
+      "themes": [
+        "Full Stack Development",
+        "Software Development",
+        "Agentic AI Engineer"
+      ],
+      "url": "https://unstop.com/hackathons/codeastra-india-2026-national-hackathon-wecodecoders-1791313",
+      "sourceUrl": "https://unstop.com/hackathons/codeastra-india-2026-national-hackathon-wecodecoders-1791313",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1791313"
+      ],
+      "firstSeen": "2026-11-04T07:54:03.136Z",
+      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "status": "closed",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Join the official group for information and updates: https://chat.whatsapp.com/KrM6QMUJxAg4t54WXPUCnF About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary .xyz domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 3–14 December 2026 Mode: Completely online Team size: 1–4 members Registration fee: Absolutely free Tracks: Agentic AI Join the official WhatsApp group for participation details, announcements and impo…",
+      "stale": false,
+      "archiveNote": "Registration closed"
+    },
+    {
       "id": "unstop:4c6799c4c823",
       "name": "AI BuildFest 2026",
       "type": "hackathon",
@@ -3798,6 +4031,39 @@
       "description": "Welcome to HackEra 2.0, Erazone's student hackathon designed to turn your ideas into real impact. Build something extraordinary, collaborate with peers, and compete for 10k prizepool. Endless Innovation. Endless Possibilities Guidelines: Eligibility: Open exclusively and completely free of cost to all current students. Format: Online software development hackathon requiring a working prototype, a presentation, and code submission. Team Composition: Teams must consist of 2 to 6 members. Both inter-college and inter-specialization team configurations are fully allowed and encouraged. Problem Statement: Solve India's growing problems by leveraging modern tech stacks, including Web Development,…",
       "stale": false,
       "archiveNote": "Registration closed"
+    },
+    {
+      "id": "unstop:2bd5aa4806d4",
+      "name": "Genisys",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2026-12-09T18:30:00.000Z",
+      "end": "2026-12-09T18:30:00.000Z",
+      "deadline": "2026-12-09T18:30:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Malaviya National Institute of Technology (MNIT), Jaipur",
+      "themes": [
+        "Agentic AI Engineer",
+        "AI Engineering"
+      ],
+      "url": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+      "sourceUrl": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1833609"
+      ],
+      "firstSeen": "2026-12-01T17:58:12.249Z",
+      "lastVerified": "2026-12-01T17:58:48.717Z",
+      "status": "delisted",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Don’t Just Build AI. Build AI That Acts. Organized by Entrepreneurship Cell, MNIT Jaipur as part of E-Summit ’27, GENISYS is a national-level innovation platform bringing together student developers, AI enthusiasts, researchers and aspiring entrepreneurs to build the next generation of intelligent, action-oriented AI systems. The hackathon challenges participants to move beyond traditional AI applications and create Agentic AI systems capable of reasoning, planning, interacting with tools and APIs, executing multi-step workflows, using context and memory, and validating outcomes. The Competition Journey Round 1 – Online Qualification Teams will participate in the online qualification proces…",
+      "stale": false,
+      "archiveNote": "No longer listed at the source"
     },
     {
       "id": "unstop:a2f1eaeb4c2f",
@@ -10398,12 +10664,12 @@
       ],
       "firstSeen": "2026-10-22T05:15:10.780Z",
       "lastVerified": "2026-11-30T10:26:56.817Z",
-      "status": "delisted",
+      "status": "archived",
       "manual": false,
       "linkStatus": "ok",
       "description": "",
       "stale": false,
-      "archiveNote": "No longer listed at the source"
+      "archiveNote": "Past event"
     }
   ]
 }
