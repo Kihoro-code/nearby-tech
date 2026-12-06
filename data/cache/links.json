@@ -1870,5 +1870,53 @@
     "blocked": false,
     "status": 200,
     "checkedAt": "2026-12-05T09:41:14.835Z"
+  },
+  "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-06T09:22:00.460Z"
+  },
+  "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-06T09:22:00.460Z"
+  },
+  "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-06T09:22:00.460Z"
+  },
+  "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-06T09:22:00.460Z"
+  },
+  "https://unstop.com/hackathons/code-red-solutions-2k27-army-institute-of-technology-ait-pune-1801200": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-06T09:22:00.460Z"
+  },
+  "https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-06T09:22:00.460Z"
+  },
+  "https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-06T09:22:00.460Z"
+  },
+  "https://unstop.com/hackathons/crackhunt-solutions-2k27-army-institute-of-technology-pune-1799765": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-06T09:22:00.460Z"
   }
 }
