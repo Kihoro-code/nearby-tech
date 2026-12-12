@@ -621,7 +621,7 @@
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-02T23:16:10.100Z"
+    "checkedAt": "2026-12-12T15:59:16.241Z"
   },
   "https://unstop.com/hackathons/code-clash-cerebro-2026-27-indian-institute-of-information-technology-vadodara-1775833": {
     "ok": true,
@@ -2140,5 +2140,29 @@
     "blocked": false,
     "status": 200,
     "checkedAt": "2026-12-11T17:01:19.827Z"
+  },
+  "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-12T15:59:16.241Z"
+  },
+  "https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-12T15:59:16.241Z"
+  },
+  "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-12T15:59:16.241Z"
+  },
+  "https://hackerzember.devfolio.co/": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-12T15:59:16.241Z"
   }
 }

@@ -1,26 +1,27 @@
 {
-  "generatedAt": "2026-12-11T16:59:49.788Z",
+  "generatedAt": "2026-12-12T15:58:41.097Z",
   "sources": [
     {
       "id": "devfolio",
       "name": "Devfolio",
       "url": "https://devfolio.co",
-      "status": "error",
+      "status": "ok",
       "events": 7,
-      "lastChecked": "2026-12-11T16:59:49.788Z",
-      "lastSuccess": "2026-12-10T15:53:07.458Z",
-      "message": "Source failed: devfolio timed out after 90000ms"
+      "lastChecked": "2026-12-12T15:58:41.097Z",
+      "lastSuccess": "2026-12-12T15:58:41.097Z",
+      "message": "7 upcoming events.",
+      "rows": 30
     },
     {
       "id": "unstop",
       "name": "Unstop",
       "url": "https://unstop.com",
       "status": "ok",
-      "events": 117,
-      "lastChecked": "2026-12-11T16:59:49.788Z",
-      "lastSuccess": "2026-12-11T16:59:49.788Z",
-      "message": "117 upcoming events.",
-      "rows": 203
+      "events": 112,
+      "lastChecked": "2026-12-12T15:58:41.097Z",
+      "lastSuccess": "2026-12-12T15:58:41.097Z",
+      "message": "112 upcoming events.",
+      "rows": 196
     },
     {
       "id": "gdg-nashik",
@@ -28,8 +29,8 @@
       "url": "https://gdg.community.dev/gdg-nashik/",
       "status": "ok",
       "events": 0,
-      "lastChecked": "2026-12-11T16:59:49.788Z",
-      "lastSuccess": "2026-12-11T16:59:49.788Z",
+      "lastChecked": "2026-12-12T15:58:41.097Z",
+      "lastSuccess": "2026-12-12T15:58:41.097Z",
       "message": "No upcoming events.",
       "rows": 4
     },
@@ -39,8 +40,8 @@
       "url": "https://www.meetup.com/wordpress-meetup-nashik/",
       "status": "ok",
       "events": 3,
-      "lastChecked": "2026-12-11T16:59:49.788Z",
-      "lastSuccess": "2026-12-11T16:59:49.788Z",
+      "lastChecked": "2026-12-12T15:58:41.097Z",
+      "lastSuccess": "2026-12-12T15:58:41.097Z",
       "message": "3 upcoming events.",
       "rows": 10
     },
@@ -50,8 +51,8 @@
       "url": "https://nashik.cncg.in/",
       "status": "ok",
       "events": 0,
-      "lastChecked": "2026-12-11T16:59:49.788Z",
-      "lastSuccess": "2026-12-11T16:59:49.788Z",
+      "lastChecked": "2026-12-12T15:58:41.097Z",
+      "lastSuccess": "2026-12-12T15:58:41.097Z",
       "message": "No upcoming events.",
       "rows": 0
     },
@@ -61,8 +62,8 @@
       "url": "https://allevents.in/nashik/technology",
       "status": "ok",
       "events": 0,
-      "lastChecked": "2026-12-11T16:59:49.788Z",
-      "lastSuccess": "2026-12-11T16:59:49.788Z",
+      "lastChecked": "2026-12-12T15:58:41.097Z",
+      "lastSuccess": "2026-12-12T15:58:41.097Z",
       "message": "No upcoming events.",
       "rows": 0
     },
@@ -72,8 +73,8 @@
       "url": "https://www.meetup.com/awsugnsk/",
       "status": "ok",
       "events": 1,
-      "lastChecked": "2026-12-11T16:59:49.788Z",
-      "lastSuccess": "2026-12-11T16:59:49.788Z",
+      "lastChecked": "2026-12-12T15:58:41.097Z",
+      "lastSuccess": "2026-12-12T15:58:41.097Z",
       "message": "1 upcoming event.",
       "rows": 1
     },
@@ -83,7 +84,7 @@
       "url": "https://www.kkwagh.edu.in/life-at-k-k-wagh/happening/events",
       "status": "error",
       "events": 0,
-      "lastChecked": "2026-12-11T16:59:49.788Z",
+      "lastChecked": "2026-12-12T15:58:41.097Z",
       "lastSuccess": "2026-10-25T15:51:18.306Z",
       "message": "Source failed: HTTP 403 for https://www.kkwagh.edu.in/life-at-k-k-wagh/happening/events"
     },
@@ -93,8 +94,8 @@
       "url": "https://siem.sandipfoundation.org/computer-engineering/events",
       "status": "ok",
       "events": 0,
-      "lastChecked": "2026-12-11T16:59:49.788Z",
-      "lastSuccess": "2026-12-11T16:59:49.788Z",
+      "lastChecked": "2026-12-12T15:58:41.097Z",
+      "lastSuccess": "2026-12-12T15:58:41.097Z",
       "message": "No upcoming events.",
       "rows": 166
     },
@@ -104,8 +105,8 @@
       "url": "https://lu.ma/mumbai",
       "status": "ok",
       "events": 0,
-      "lastChecked": "2026-12-11T16:59:49.788Z",
-      "lastSuccess": "2026-12-11T16:59:49.788Z",
+      "lastChecked": "2026-12-12T15:58:41.097Z",
+      "lastSuccess": "2026-12-12T15:58:41.097Z",
       "message": "No upcoming events.",
       "rows": 0
     },
@@ -115,8 +116,8 @@
       "url": "https://www.mlh.com/events",
       "status": "ok",
       "events": 0,
-      "lastChecked": "2026-12-11T16:59:49.788Z",
-      "lastSuccess": "2026-12-11T16:59:49.788Z",
+      "lastChecked": "2026-12-12T15:58:41.097Z",
+      "lastSuccess": "2026-12-12T15:58:41.097Z",
       "message": "No upcoming events.",
       "rows": 0
     }
