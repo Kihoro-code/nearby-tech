@@ -2326,5 +2326,59 @@
     "blocked": false,
     "status": 200,
     "checkedAt": "2026-12-15T20:49:08.956Z"
+  },
+  "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-16T12:48:59.622Z"
+  },
+  "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-16T12:48:59.622Z"
+  },
+  "https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-space-1867476": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-16T12:48:59.622Z"
+  },
+  "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-16T12:48:59.622Z"
+  },
+  "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-16T12:48:59.622Z"
+  },
+  "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-16T12:48:59.622Z"
+  },
+  "https://unstop.com/hackathons/agentic-product-hackathon-product-space-1867451": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-16T12:48:59.622Z"
+  },
+  "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-16T12:48:59.622Z"
+  },
+  "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-16T12:48:59.622Z"
   }
 }
