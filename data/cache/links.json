@@ -2331,19 +2331,19 @@
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-16T12:48:59.622Z"
+    "checkedAt": "2026-12-18T07:02:23.391Z"
   },
   "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352": {
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-16T12:48:59.622Z"
+    "checkedAt": "2026-12-18T07:02:23.391Z"
   },
   "https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-space-1867476": {
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-16T12:48:59.622Z"
+    "checkedAt": "2026-12-18T07:02:23.391Z"
   },
   "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769": {
     "ok": true,
@@ -2355,31 +2355,31 @@
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-16T12:48:59.622Z"
+    "checkedAt": "2026-12-18T07:02:23.391Z"
   },
   "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053": {
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-16T12:48:59.622Z"
+    "checkedAt": "2026-12-18T07:02:23.391Z"
   },
   "https://unstop.com/hackathons/agentic-product-hackathon-product-space-1867451": {
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-16T12:48:59.622Z"
+    "checkedAt": "2026-12-18T07:02:23.391Z"
   },
   "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112": {
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-16T12:48:59.622Z"
+    "checkedAt": "2026-12-18T07:02:23.391Z"
   },
   "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438": {
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-16T12:48:59.622Z"
+    "checkedAt": "2026-12-18T07:02:23.391Z"
   },
   "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890": {
     "ok": true,
@@ -2404,5 +2404,53 @@
     "blocked": false,
     "status": 200,
     "checkedAt": "2026-12-17T07:41:09.405Z"
+  },
+  "https://unstop.com/hackathons/nirmaan-27-mukesh-patel-school-of-technology-management-and-engineering-nmims-mumbai-1844726": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-18T07:02:23.391Z"
+  },
+  "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-18T07:02:23.391Z"
+  },
+  "https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-18T07:02:23.391Z"
+  },
+  "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-18T07:02:23.391Z"
+  },
+  "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-18T07:02:23.391Z"
+  },
+  "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-18T07:02:23.391Z"
+  },
+  "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-18T07:02:23.391Z"
+  },
+  "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-18T07:02:23.391Z"
   }
 }
