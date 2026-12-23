@@ -1185,7 +1185,7 @@
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-21T07:44:56.952Z"
+    "checkedAt": "2026-12-23T07:44:07.013Z"
   },
   "https://unstop.com/hackathons/craft-n-code-telangana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1746232": {
     "ok": true,
@@ -2608,5 +2608,53 @@
     "blocked": false,
     "status": 200,
     "checkedAt": "2026-12-22T07:52:32.160Z"
+  },
+  "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-23T07:44:07.013Z"
+  },
+  "https://unstop.com/hackathons/buildandbreak-india-national-hackathon-buildx-1881636": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-23T07:44:07.013Z"
+  },
+  "https://unstop.com/hackathons/placement-readiness-challenge-quantitative-aptitude-logical-reasoning-unsaidtalks-education-1718550": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-23T07:44:07.013Z"
+  },
+  "https://unstop.com/hackathons/code-relay-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1882172": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-23T07:44:07.013Z"
+  },
+  "https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-23T07:44:07.013Z"
+  },
+  "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-23T07:44:07.013Z"
+  },
+  "https://unstop.com/hackathons/uiux-showdown-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhuba-1881125": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-23T07:44:07.013Z"
+  },
+  "https://unstop.com/hackathons/neuramorphix-hackforge-20-srm-institute-of-science-and-technology-kattankulathur-chennai-1868404": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-23T07:44:07.013Z"
   }
 }
