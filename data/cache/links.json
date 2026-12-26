@@ -1413,7 +1413,7 @@
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-20T06:57:50.296Z"
+    "checkedAt": "2026-12-26T07:43:03.779Z"
   },
   "https://unstop.com/hackathons/claude-build-challenge-2026-sage-university-bhopal-1821912": {
     "ok": true,
@@ -2037,7 +2037,7 @@
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-24T07:47:19.464Z"
+    "checkedAt": "2026-12-26T07:43:03.779Z"
   },
   "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206": {
     "ok": true,
@@ -2782,5 +2782,29 @@
     "blocked": false,
     "status": 200,
     "checkedAt": "2026-12-25T07:59:07.849Z"
+  },
+  "https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-26T07:43:03.779Z"
+  },
+  "https://unstop.com/hackathons/bithunt-50-indian-institute-of-technology-iit-dharwad-1888781": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-26T07:43:03.779Z"
+  },
+  "https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-26T07:43:03.779Z"
+  },
+  "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-26T07:43:03.779Z"
   }
 }
