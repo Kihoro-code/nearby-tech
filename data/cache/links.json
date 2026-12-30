@@ -1413,13 +1413,13 @@
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-26T07:43:03.779Z"
+    "checkedAt": "2026-12-30T08:26:10.531Z"
   },
   "https://unstop.com/hackathons/claude-build-challenge-2026-sage-university-bhopal-1821912": {
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-25T07:59:07.849Z"
+    "checkedAt": "2026-12-30T08:26:10.531Z"
   },
   "https://promptwaves.devfolio.co/": {
     "ok": true,
@@ -2319,7 +2319,7 @@
     "ok": true,
     "blocked": false,
     "status": 200,
-    "checkedAt": "2026-12-27T07:40:46.762Z"
+    "checkedAt": "2026-12-30T08:26:10.531Z"
   },
   "https://unstop.com/hackathons/cyber-cypher-60-taqneeq-190-mukesh-patel-school-of-technology-management-engineering-1860418": {
     "ok": true,
@@ -2950,5 +2950,47 @@
     "blocked": false,
     "status": 200,
     "checkedAt": "2026-12-29T08:45:30.633Z"
+  },
+  "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-30T08:26:10.531Z"
+  },
+  "https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-30T08:26:10.531Z"
+  },
+  "https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-30T08:26:10.531Z"
+  },
+  "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-30T08:26:10.531Z"
+  },
+  "https://unstop.com/hackathons/code-club-online-assessment-sy-and-ty-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1901536": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-30T08:26:10.531Z"
+  },
+  "https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-30T08:26:10.531Z"
+  },
+  "https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420": {
+    "ok": true,
+    "blocked": false,
+    "status": 200,
+    "checkedAt": "2026-12-30T08:26:10.531Z"
   }
 }
