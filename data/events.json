@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:49:59.806Z",
+  "generatedAt": "2027-01-02T08:15:38.408Z",
   "windowDays": 90,
   "events": [
     {
@@ -29,7 +29,7 @@
         "https://www.meetup.com/wordpress-meetup-nashik/events/fkctktykccbfc/"
       ],
       "firstSeen": "2026-10-25T15:44:23.212Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -62,7 +62,7 @@
         "https://www.meetup.com/wordpress-meetup-nashik/events/fkctktykcdbkc/"
       ],
       "firstSeen": "2026-11-30T10:26:28.050Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -95,46 +95,11 @@
         "https://www.meetup.com/wordpress-meetup-nashik/events/fkctktykcfbkc/"
       ],
       "firstSeen": "2026-12-28T08:42:49.462Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "Wordpress Meetup Nashik Join us for the Nashik WordPress Meetup, in March 2024! Whether you're a WordPress enthusiast, a professional developer, a content creator, or just curious about WordPress, this meetup is the perfect opportunity to enhance your skills, share knowledge, and network with fellow WordPress users in Nashik."
-    },
-    {
-      "id": "unstop:d9a253fb2a78",
-      "name": "Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity",
-      "type": "hackathon",
-      "mode": "in-person",
-      "lane": "maharashtra",
-      "start": "2027-01-01T18:30:00.000Z",
-      "end": "2027-01-01T18:30:00.000Z",
-      "deadline": "2027-01-01T18:30:00.000Z",
-      "city": "Nagpur",
-      "venue": "VNIT Ventures Vault Foundation",
-      "state": "Maharashtra",
-      "country": "India",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "VNIT Ventures Vault Foundation (V3F)",
-      "themes": [
-        "Biomedical Engineering"
-      ],
-      "url": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
-      "sourceUrl": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1889657"
-      ],
-      "firstSeen": "2026-12-26T07:42:24.331Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
-      "status": "active",
-      "travelNote": "Check if round 1 is online",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "WELLNESS VAULT 2026 National Health-Tech Innovation Cohort About the Program Wellness Vault is a National Health-Tech Innovation Cohort designed to drive innovation in preventive healthcare, personal wellness, and sustainable everyday habits. Organised by V3F Foundation, in association with Habuild, with InUnity as the Innovation Partner , the initiative brings together students, innovators, developers, designers, entrepreneurs, and startups to develop technology-driven solutions addressing real-world wellness challenges. The cohort focuses on key aspects of everyday well-being, including physical activity, nutrition, sleep, mental relaxation, and community-driven habit formation. The objec…"
     },
     {
       "id": "unstop:a935c84461b4",
@@ -165,7 +130,7 @@
         "1906840"
       ],
       "firstSeen": "2027-01-01T08:49:59.806Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -200,7 +165,7 @@
         "1786992"
       ],
       "firstSeen": "2026-11-01T07:58:14.804Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -208,41 +173,39 @@
       "description": "Technova 2027 – Startup-First Hackathon Think. Build. Innovate. Pitch. Technova 2027 is an 8-hour startup-first hackathon organized by Burhani College, Mumbai. It is designed to bring together creative thinkers, developers, innovators, and aspiring entrepreneurs to solve real-world problems through technology. Unlike traditional hackathons, TECHNOVA focuses not only on building applications but also on developing practical solutions with business potential. Participants will be challenged to think like startup founders, build a functional Minimum Viable Product (MVP), and present their ideas effectively. Event Details: Event: Technova 2027 Date: 23 January 2027 Duration: 8 Hours Venue: Burh…"
     },
     {
-      "id": "unstop:5a970c80c134",
-      "name": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
+      "id": "unstop:282870567a1a",
+      "name": "Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity",
       "type": "hackathon",
-      "mode": "hybrid",
+      "mode": "in-person",
       "lane": "maharashtra",
-      "start": "2027-01-08T06:24:53.000Z",
-      "end": "2027-01-08T06:24:53.000Z",
-      "deadline": "2027-01-08T06:24:53.000Z",
-      "city": "Navi Mumbai",
-      "venue": "Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+      "start": "2027-01-08T18:30:00.000Z",
+      "end": "2027-01-08T18:30:00.000Z",
+      "deadline": "2027-01-08T18:30:00.000Z",
+      "city": "Nagpur",
+      "venue": "VNIT Ventures Vault Foundation",
       "state": "Maharashtra",
       "country": "India",
       "cost": "free",
       "costLabel": "Free",
-      "host": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
-      "prize": "₹8,000 · ₹4,000",
+      "host": "VNIT Ventures Vault Foundation (V3F)",
       "themes": [
-        "Machine Learning Engineering",
-        "Data Science"
+        "Biomedical Engineering"
       ],
-      "url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
-      "sourceUrl": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
+      "url": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
+      "sourceUrl": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
       "sources": [
         "unstop"
       ],
       "sourceIds": [
-        "1880095"
+        "1889657"
       ],
-      "firstSeen": "2026-12-24T07:46:44.929Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "firstSeen": "2026-12-26T07:42:24.331Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
       "linkStatus": "ok",
-      "description": "Neural Vault is a Machine Learning-based black-box predictive modelling competition where teams of two participants will be challenged to analyse an unfamiliar dataset and develop models capable of generating accurate predictions. Participants will work with the provided data, uncover hidden patterns, perform preprocessing and feature engineering, and build and optimise suitable Machine Learning models. The competition will evaluate participants' ability to develop effective predictive solutions, with their submissions assessed against a hidden test dataset that will remain inaccessible throughout the challenge. It will provide a platform to demonstrate analytical thinking, technical profic…"
+      "description": "WELLNESS VAULT 2026 National Health-Tech Innovation Cohort About the Program Wellness Vault is a National Health-Tech Innovation Cohort designed to drive innovation in preventive healthcare, personal wellness, and sustainable everyday habits. Organised by V3F Foundation, in association with Habuild, with InUnity as the Innovation Partner , the initiative brings together students, innovators, developers, designers, entrepreneurs, and startups to develop technology-driven solutions addressing real-world wellness challenges. The cohort focuses on key aspects of everyday well-being, including physical activity, nutrition, sleep, mental relaxation, and community-driven habit formation. The objec…"
     },
     {
       "id": "unstop:66ca3d675728",
@@ -272,7 +235,7 @@
         "1888850"
       ],
       "firstSeen": "2026-12-25T07:58:31.454Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -308,7 +271,7 @@
         "1882172"
       ],
       "firstSeen": "2026-12-23T07:43:30.974Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -344,7 +307,7 @@
         "1892683"
       ],
       "firstSeen": "2026-12-27T07:40:14.337Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -379,7 +342,7 @@
         "1905076"
       ],
       "firstSeen": "2026-12-31T08:28:17.993Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
@@ -415,7 +378,7 @@
         "1857150"
       ],
       "firstSeen": "2026-12-21T07:44:23.859Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -452,12 +415,49 @@
         "1876231"
       ],
       "firstSeen": "2026-12-30T08:25:32.632Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
       "linkStatus": "ok",
       "description": "ARONEX 1.0 is a National-Level 24-Hour Hackathon organised by Sharadchandra Pawar College of Engineering, Otur, Pune, Maharashtra. The event provides a platform for students across India to showcase their innovative ideas, technical skills, and problem-solving abilities by developing practical solutions to real-world challenges. Theme: Innovation for a Smarter and Sustainable Future REGISTER HERE NOW !! Event Highlights 24-Hour Offline Buildathon. Open to Diploma, UG, and PG students from all streams. Team Size: 2–4 Members. Four Innovation Domains. Prize Pool: ₹25,000+. Cash Prizes, Trophies, and Certificates. Registration Fee Structure Round 1 – Registration and PPT Submission: ₹100 per t…"
+    },
+    {
+      "id": "unstop:99297083d909",
+      "name": "Forge-A-Thon",
+      "type": "hackathon",
+      "mode": "in-person",
+      "lane": "maharashtra",
+      "start": "2027-01-14T18:30:03.000Z",
+      "end": "2027-01-14T18:30:03.000Z",
+      "deadline": "2027-01-09T07:48:58.000Z",
+      "city": "Nagpur Division",
+      "venue": "Indian Institute Of Information Technology,Nagpur",
+      "state": "Maharashtra",
+      "country": "India",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Indian Institute of Information Technology (IIIT), Nagpur",
+      "prize": "₹20,000 · ₹15,000",
+      "themes": [
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "url": "https://unstop.com/hackathons/forge-a-thon-e-summit-2027-iiitn-1910858",
+      "sourceUrl": "https://unstop.com/hackathons/forge-a-thon-e-summit-2027-iiitn-1910858",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1910858"
+      ],
+      "firstSeen": "2027-01-02T08:15:38.408Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
+      "status": "active",
+      "travelNote": "Check if round 1 is online",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Forge-A-Thon is E-Summit's flagship 24-hour inter-college startup-focused hackathon , organised by Udyam – E-Cell, IIIT Nagpur . The top 20 shortlisted teams will build and demonstrate working Minimum Viable Products (MVPs) that solve real-world problems, focusing on working products rather than just slide decks. Event Highlights 24-hour intensive startup-focused build sprint at IIIT Nagpur. Real-world company-provided problem statements, with 8 E-Summit themes as fallback. Strict fresh GitHub commit tracking and live MVP demonstrations. Evaluation by partner company representatives and IIIT Nagpur faculty. Top 3 teams crowned 1st, 2nd, and 3rd Place Winners. Competition Structure Stage 1 –…"
     },
     {
       "id": "unstop:3840ebf94c5e",
@@ -488,12 +488,12 @@
         "1747444"
       ],
       "firstSeen": "2026-12-22T07:51:51.527Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
       "linkStatus": "ok",
-      "description": "Hackathon Rules and Regulations Eligibility & Team Formation: Participants: open to all eligible students in undergraduate and postgraduate colleges across India. All participants must be at least 18 years old (or provide a signed parental consent form if minors are permitted). Team Size: teams must consist of 2 to 4 members. Solo participation is permitted only with prior organizer approval. Registration: every team member must register individually before the event deadline and check in at the start of Day 1. All teams must carry their college identification card xeroxes and no objection certificate to be obtained from the college to participate in the event. Team Changes: no team roster…"
+      "description": "Hackathon Rules and Regulations Registration fees of Rs. 400 per team will be taken. Eligibility & Team Formation: Participants: open to all eligible students in undergraduate and postgraduate colleges across India. All participants must be at least 18 years old (or provide a signed parental consent form if minors are permitted). Team Size: teams must consist of 2 to 4 members. Solo participation is permitted only with prior organizer approval. Registration: every team member must register individually before the event deadline and check in at the start of Day 1. All teams must carry their college identification card xeroxes and no objection certificate to be obtained from the college to pa…"
     },
     {
       "id": "unstop:124510978749",
@@ -524,7 +524,7 @@
         "1892393"
       ],
       "firstSeen": "2026-12-31T08:28:17.993Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -561,7 +561,7 @@
         "1879955"
       ],
       "firstSeen": "2026-12-25T07:58:31.454Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -596,7 +596,7 @@
         "1862838"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -631,12 +631,12 @@
         "1899209"
       ],
       "firstSeen": "2026-12-30T08:25:32.632Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
       "linkStatus": "ok",
-      "description": "HackSync 2027 is a 24-hour national-level hackathon hosted at Thadomal Shahani Engineering College from 20th January 2027 to 22nd January 2027 , bringing together innovative minds from across the country to collaborate, build, and solve real-world problems. Designed around the theme “DOOMSDAY” , the event challenges participants to think creatively while developing impactful solutions across three domains: Web/App,AI-ML,Social Cause Guidelines: First Round: 24 hours(21st January 7pm to 22nd January 7pm) Second Round: 23rd January 10:00am Inter-college team members are not allowed Inter-specialization(cross branch) members in one team are allowed All development must be done during the hacka…"
+      "description": "HackSync 2027 is a 24-hour national-level hackathon hosted at Thadomal Shahani Engineering College from 21st January 2027 to 23rd January 2027 , bringing together innovative minds from across the country to collaborate, build, and solve real-world problems. Designed around the theme “DOOMSDAY” , the event challenges participants to think creatively while developing impactful solutions across three domains: Web/App,AI-ML,Social Cause Guidelines: First Round: 24 hours(21st January 7pm to 22nd January 7pm) Second Round: 23rd January 10:00am Inter-college team members are allowed All development must be done during the hackathon. Pre-built projects are not allowed, though public libraries, APIs…"
     },
     {
       "id": "unstop:8f2a769f3323",
@@ -668,7 +668,7 @@
         "1874095"
       ],
       "firstSeen": "2026-12-22T07:51:51.527Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
@@ -701,7 +701,7 @@
         "409173af22ac40d5aecb47ea06886ab3"
       ],
       "firstSeen": "2026-12-08T12:16:06.255Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -742,7 +742,7 @@
         "01a275e7-c671-f95b-44dc-53765a218240"
       ],
       "firstSeen": "2026-10-31T07:25:08.668Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -778,7 +778,7 @@
         "1792152"
       ],
       "firstSeen": "2026-11-17T09:39:46.099Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
@@ -814,7 +814,7 @@
         "1844726"
       ],
       "firstSeen": "2026-12-18T07:01:49.124Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
@@ -850,48 +850,12 @@
         "1879265"
       ],
       "firstSeen": "2026-12-22T07:51:51.527Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
       "linkStatus": "ok",
       "description": "INNERVE 11 is the 11th edition of India's largest student-driven hackathon, organised by the Open Source Software Club (OSS Club), Army Institute of Technology (AIT), Pune. It is a national-level, 24-hour offline hackathon designed to encourage innovation, creativity, technical excellence and real-world problem-solving. The event will take place on 29 -30 January 2027 at Army Institute of Technology, Pune, with a prize pool of ₹12,00,000+. Eligibility Criteria: Open to undergraduate students from colleges and universities across India. Participants must register in teams of 2-4 members. Students from different colleges are allowed to form a team (inter-college participation is permitted). S…"
-    },
-    {
-      "id": "unstop:1404f1c047df",
-      "name": "GIT.COMMIT.PUSH HACKATHON",
-      "type": "hackathon",
-      "mode": "in-person",
-      "lane": "maharashtra",
-      "start": "2027-01-31T06:46:00.000Z",
-      "end": "2027-01-31T06:46:00.000Z",
-      "deadline": "2027-01-07T18:30:00.000Z",
-      "city": "Pune",
-      "venue": "Pune, Maharashtra, India",
-      "state": "Maharashtra",
-      "country": "India",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "Swiftscale Software",
-      "prize": "₹1,00,000",
-      "themes": [
-        "Software Development"
-      ],
-      "url": "https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-software-llp-1865987",
-      "sourceUrl": "https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-software-llp-1865987",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1865987"
-      ],
-      "firstSeen": "2026-12-28T08:42:49.462Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
-      "status": "active",
-      "travelNote": "Round 1 online",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "GIT.COMMIT.PUSH Organized by ARQON Vectors & SwiftScale Software About the Hackathon GIT.COMMIT.PUSH is a two-round national innovation hackathon designed for builders who want to solve real, unsolved engineering problems instead of building generic wrappers. Start online from anywhere in India in Round 1, and earn your seat at the 24-hour offline final round hosted at a partner college campus in Pune, Maharashtra. Entry Fee: Free (₹0) ELIGIBILITY CRITERIA • Team Size: Minimum 3, Maximum 5 members per team. (Solo entries and teams of fewer than 3 members are not eligible.) • Individual Registration Sync: Every team member must register individually on Unstop under the same Team ID before Ro…"
     },
     {
       "id": "unstop:94d59e07980b",
@@ -922,7 +886,7 @@
         "1866332"
       ],
       "firstSeen": "2026-12-25T07:58:31.454Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -958,12 +922,48 @@
         "1747120"
       ],
       "firstSeen": "2026-12-08T12:16:06.255Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
       "linkStatus": "ok",
       "description": "Craft N Code – Maharashtra State Qualifier This State Round is exclusively for students studying in colleges across Maharashtra . Please register only if your institution is located in Maharashtra. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Maharashtra State Qualifier , organized by ACM Student Chapter, VNIT Nagpur . This qualifier provides an opportunity for Maharashtra's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bhubaneswar . The Maharashtra State Qualifier will follow a structured evaluation process where teams will get the opportunity to un…"
+    },
+    {
+      "id": "unstop:97a7c85d2776",
+      "name": "GIT.COMMIT.PUSH HACKATHON",
+      "type": "hackathon",
+      "mode": "in-person",
+      "lane": "maharashtra",
+      "start": "2027-02-07T03:46:00.000Z",
+      "end": "2027-02-07T03:46:00.000Z",
+      "deadline": "2027-01-07T18:30:00.000Z",
+      "city": "Pune",
+      "venue": "Pune, Maharashtra, India",
+      "state": "Maharashtra",
+      "country": "India",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Swiftscale Software",
+      "prize": "₹1,00,000",
+      "themes": [
+        "Software Development"
+      ],
+      "url": "https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-software-llp-1865987",
+      "sourceUrl": "https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-software-llp-1865987",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1865987"
+      ],
+      "firstSeen": "2026-12-28T08:42:49.462Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
+      "status": "active",
+      "travelNote": "Round 1 online",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "GIT.COMMIT.PUSH Organized by ARQON Vectors & SwiftScale Software About the Hackathon GIT.COMMIT.PUSH is a two-round national innovation hackathon designed for builders who want to solve real, unsolved engineering problems instead of building generic wrappers. Start online from anywhere in India in Round 1, and earn your seat at the 24-hour offline final round hosted at a partner college campus in Pune, Maharashtra. Entry Fee: Free (₹0) ELIGIBILITY CRITERIA • Team Size: Minimum 3, Maximum 5 members per team. (Solo entries and teams of fewer than 3 members are not eligible.) • Individual Registration Sync: Every team member must register individually on Unstop under the same Team ID before Ro…"
     },
     {
       "id": "unstop:619d79e07b29",
@@ -994,12 +994,47 @@
         "1849632"
       ],
       "firstSeen": "2026-12-12T15:58:41.097Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
       "linkStatus": "ok",
       "description": "We4Tech 6.5 – From Ideas to Impact Are you ready to turn your ideas into impactful technological solutions? We4Tech 6.5 is a problem-solving hackathon that brings together creative minds, aspiring innovators and technology enthusiasts to tackle real-world challenges through technology. Organised as part of WeBiz 2027, this hackathon invites undergraduate and postgraduate students from diverse academic backgrounds to collaborate, innovate and develop solutions that address practical challenges. Participants will have the opportunity to identify meaningful problems, propose innovative solutions, develop working prototypes or demonstrable proofs of concept, and present their ideas before an ex…"
+    },
+    {
+      "id": "unstop:e2d3669a8508",
+      "name": "Hack With Mumbai 4.0",
+      "type": "hackathon",
+      "mode": "in-person",
+      "lane": "maharashtra",
+      "start": "2027-02-14T18:30:00.000Z",
+      "end": "2027-02-14T18:30:00.000Z",
+      "deadline": "2027-02-14T18:30:00.000Z",
+      "city": "Navi Mumbai",
+      "venue": "Bharati Vidyapeeth (Deemed to be University), Department of Engineering and Technology Plot No.KC1, Sector 3, Kharghar",
+      "state": "Maharashtra",
+      "country": "India",
+      "cost": "paid",
+      "costLabel": "₹2,000",
+      "host": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+      "themes": [
+        "Quizzes & Treasure Hunt"
+      ],
+      "url": "https://unstop.com/hackathons/hack-with-mumbai-40-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1889868",
+      "sourceUrl": "https://unstop.com/hackathons/hack-with-mumbai-40-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1889868",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1889868"
+      ],
+      "firstSeen": "2027-01-02T08:15:38.408Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
+      "status": "active",
+      "travelNote": "Check if round 1 is online",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "36 Hours. Limitless Innovation. Real-World Impact. Get ready to turn your ideas into impactful solutions at HackWithMumbai 4.0 , a 36-hour national-level innovation hackathon bringing together passionate innovators, developers, designers, problem-solvers and aspiring entrepreneurs. Organised by Bharati Vidyapeeth (Deemed to be University), Department of Engineering and Technology, Navi Mumbai , in association with HackWithIndia – BVUDET Student Chapter , HackWithMumbai 4.0 is an opportunity to collaborate, experiment with emerging technologies and build solutions to real-world challenges. Whether you are passionate about technology, innovation, entrepreneurship or problem-solving, this is y…"
     },
     {
       "id": "unstop:3be27b209716",
@@ -1029,12 +1064,49 @@
         "1882169"
       ],
       "firstSeen": "2026-12-24T07:46:44.929Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
       "linkStatus": "ok",
       "description": "Ignisia '27 : MIT-WPU INTERNATIONAL TECH FEST Step into a world where ideas turn into innovation at Ignisia 2027 , the International Tech Fest hosted by Ignisia Club, Dr. Vishwanath Karad MIT World Peace University, Pune. Ignisia brings together passionate innovators, problem-solvers and technology enthusiasts on one platform to compete, collaborate and create. Featuring exciting technical competitions, hands on workshops, robotics battles, design and hardware challenges, and a vibrant Tech Expo, the fest offers something for every aspiring technologist. IGNISIA builds on Ignisia '26, which drew 1,600+ applicants and 452 teams. Agentic AI Hackathon At the heart of Ignisia is its flagship 24…"
+    },
+    {
+      "id": "unstop:75700c533f2f",
+      "name": "Navonmesh 2027 National Level 24 Hours Hackathon",
+      "type": "hackathon",
+      "mode": "in-person",
+      "lane": "maharashtra",
+      "start": "2027-02-27T12:30:00.000Z",
+      "end": "2027-02-27T12:30:00.000Z",
+      "deadline": "2027-01-23T18:29:30.000Z",
+      "city": "Pune",
+      "venue": "MES Institute of Management & Career Courses (IMCC)",
+      "state": "Maharashtra",
+      "country": "India",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "MES Institute of Management & Career Courses (IMCC), Pune",
+      "prize": "₹1,25,000 · ₹75,000",
+      "themes": [
+        "Applied Research",
+        "Software Development"
+      ],
+      "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
+      "sourceUrl": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1906321"
+      ],
+      "firstSeen": "2027-01-01T08:49:59.806Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
+      "status": "active",
+      "travelNote": "Round 1 online",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Navonmesh 2027 is a 24-hour National-Level Hackathon organized by Maharashtra Education Society’s Institute of Management and Career Courses (IMCC), Pune (Autonomous). The hackathon aims to foster innovation, problem-solving, teamwork, and real-world application of technology among students across India. The event will be conducted in 3 rounds , starting with an online idea submission round , followed by a 24-hour on-ground hackathon , and concluding with a Grand Finale for shortlisted teams. Registration & Fees Round 1 (Online Idea Submission): Entry Fee:No Fees Round 2 (On-Ground Hackathon – Shortlisted Teams Only): Participation Fee: ₹500 (exclusive applicable taxes) per team Fees once p…"
     },
     {
       "id": "unstop:c6d045311037",
@@ -1066,7 +1138,7 @@
         "1902457"
       ],
       "firstSeen": "2026-12-30T08:25:32.632Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -1102,7 +1174,7 @@
         "1799761"
       ],
       "firstSeen": "2026-12-05T09:40:38.799Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -1139,7 +1211,7 @@
         "1799758"
       ],
       "firstSeen": "2026-12-05T09:40:38.799Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -1176,7 +1248,7 @@
         "1801200"
       ],
       "firstSeen": "2026-12-06T09:21:28.295Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -1213,7 +1285,7 @@
         "1836681"
       ],
       "firstSeen": "2026-12-06T09:21:28.295Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Round 1 online",
       "manual": false,
@@ -1250,7 +1322,7 @@
         "1802089"
       ],
       "firstSeen": "2026-12-07T10:24:45.661Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -1287,7 +1359,7 @@
         "1856859"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "travelNote": "Check if round 1 is online",
       "manual": false,
@@ -1316,7 +1388,7 @@
         "f70d5bcd5515445b82f0f5342157b20a"
       ],
       "firstSeen": "2026-12-02T23:15:37.043Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1344,7 +1416,7 @@
         "e52cfb958a294bb7975aa76309656d5e"
       ],
       "firstSeen": "2026-12-12T15:58:41.097Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1374,7 +1446,7 @@
         "752b3f24fe6c47f495239a08416262f7"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1403,75 +1475,11 @@
         "342ebbc273ba4402bc850ea0f66042f5"
       ],
       "firstSeen": "2026-12-27T07:40:14.337Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "UEC BuildFest is the flagship 24-hour offline hackathon hosted by Google Developer Group (GDG) on Campus – Ujjain Engineering College (UEC), Ujjain. Designed to push student developers beyond slide decks into real-world system engineering, rapid prototyping, and deployable MVPs, UEC BuildFest brings together top builders for an intense 24-hour sprint. How It Works Phase 1 — Online Screening (Dec 15, 2026 – Jan 15, 2027): Form a team of 2–4 members under the Open Innovation theme. Submit your Presentation Deck (PPT/PDF), a working MVP/prototype (GitHub repo or live link), and a YouTube demo video showcasing your solution to a real sociological, infrastructural, or economic challenge. Shortli…"
-    },
-    {
-      "id": "unstop:aabbb7697208",
-      "name": "Inner Circle Hack '26",
-      "type": "hackathon",
-      "mode": "online",
-      "lane": "online",
-      "start": "2027-01-01T18:15:00.000Z",
-      "end": "2027-01-01T18:15:00.000Z",
-      "deadline": "2027-01-01T18:15:00.000Z",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "Jaypee Institute of Information Technology (JIIT), Noida",
-      "prize": "Winning teams",
-      "themes": [
-        "Software Development",
-        "Quizzes & Treasure Hunt"
-      ],
-      "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
-      "sourceUrl": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1871073"
-      ],
-      "firstSeen": "2026-12-19T06:49:53.705Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
-      "status": "active",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "Inner Circle Hack '26 Organised by JODC, with partner communities CICE & GDG 128 Inner Circle Hack '26 is an online, invite-only hackathon organised by the JIIT Open-Source Developers' Circle (JODC). Build anything over the winter break, ship it as real open source, and get it reviewed by the club. Eligibility Invite-only. Teams of 1 to 3 members. Every team needs at least 1 member from JODC, CICE, or GDG 128. This will be verified during judging using enrollment numbers. A club member can be part of only one team. How It Works (Single Round) Register your team and submit your project in the Project Submission section before the deadline. You can edit your submission anytime until the deadl…"
-    },
-    {
-      "id": "unstop:1a585eea1246",
-      "name": "VYTRON'26 Hackathon",
-      "type": "hackathon",
-      "mode": "online",
-      "lane": "online",
-      "start": "2027-01-01T18:30:05.000Z",
-      "end": "2027-01-01T18:30:05.000Z",
-      "deadline": "2027-01-01T18:30:05.000Z",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "Droidecks",
-      "prize": "₹50,000 · ₹30,000",
-      "themes": [
-        "Software Development",
-        "Others"
-      ],
-      "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-      "sourceUrl": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1786652"
-      ],
-      "firstSeen": "2026-12-06T09:21:28.295Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
-      "status": "active",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) After registration or filling this form - You will receive the ppt submission link through mail - vytron26@gmail.com ( Please check spam folder too) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students, developers, and innovators from colleges across India to transform creative ideas into impactful real-world solutions. Participants can explore all technology domains, including Artificial Intelligence, Machine Learning, Web Development, Cybersecurity, Blockchain, Internet of…"
     },
     {
       "id": "unstop:ae32d2277a75",
@@ -1498,7 +1506,7 @@
         "1875904"
       ],
       "firstSeen": "2026-12-24T07:46:44.929Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1529,11 +1537,43 @@
         "1875971"
       ],
       "firstSeen": "2026-12-24T07:46:44.929Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 5 (Visualization Best Practices and Real Case Studies), Set B. The test has 10 simple auto-graded coding questions. Each question presents a short Python program that contains a bug, along with a problem statement, input format, output format and constraints. Your task is to read the code carefully, find the error, and fix the code so that the program produces the correct output for every test case. Input is read from standard input and output is written to standard output. Each question carries 10 marks and the total is 100 marks. Python 3 is the only language available. Read each problem statement…"
+    },
+    {
+      "id": "unstop:fa03fb994647",
+      "name": "VYTRON'26 Hackathon",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2027-01-02T18:30:05.000Z",
+      "end": "2027-01-02T18:30:05.000Z",
+      "deadline": "2027-01-02T18:30:05.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Droidecks",
+      "prize": "₹50,000 · ₹30,000",
+      "themes": [
+        "Software Development",
+        "Others"
+      ],
+      "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+      "sourceUrl": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1786652"
+      ],
+      "firstSeen": "2026-12-06T09:21:28.295Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
+      "status": "active",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) After registration or filling this form - You will receive the ppt submission link through mail - vytron26@gmail.com ( Please check spam folder too) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students, developers, and innovators from colleges across India to transform creative ideas into impactful real-world solutions. Participants can explore all technology domains, including Artificial Intelligence, Machine Learning, Web Development, Cybersecurity, Blockchain, Internet of…"
     },
     {
       "id": "unstop:097a554a648e",
@@ -1560,7 +1600,7 @@
         "1859609"
       ],
       "firstSeen": "2026-12-13T14:55:10.463Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1592,7 +1632,7 @@
         "1839499"
       ],
       "firstSeen": "2026-12-02T23:15:37.043Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1624,7 +1664,7 @@
         "1901533"
       ],
       "firstSeen": "2026-12-30T08:25:32.632Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1655,7 +1695,7 @@
         "1901539"
       ],
       "firstSeen": "2026-12-30T08:25:32.632Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1686,7 +1726,7 @@
         "1877348"
       ],
       "firstSeen": "2026-12-24T07:46:44.929Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1717,7 +1757,7 @@
         "1877356"
       ],
       "firstSeen": "2026-12-24T07:46:44.929Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1748,7 +1788,7 @@
         "1903973"
       ],
       "firstSeen": "2026-12-31T08:28:17.993Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1778,7 +1818,7 @@
         "1718550"
       ],
       "firstSeen": "2026-12-23T07:43:30.974Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1809,7 +1849,7 @@
         "1821912"
       ],
       "firstSeen": "2026-11-22T08:39:50.096Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1841,7 +1881,7 @@
         "1870928"
       ],
       "firstSeen": "2026-12-19T06:49:53.705Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1871,7 +1911,7 @@
         "1883068"
       ],
       "firstSeen": "2026-12-24T07:46:44.929Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1903,7 +1943,7 @@
         "1845929"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1934,7 +1974,7 @@
         "1850452"
       ],
       "firstSeen": "2026-12-09T13:26:06.776Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -1966,7 +2006,7 @@
         "1845918"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2000,7 +2040,7 @@
         "1902873"
       ],
       "firstSeen": "2026-12-31T08:28:17.993Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2031,7 +2071,7 @@
         "1856112"
       ],
       "firstSeen": "2026-12-11T16:59:49.788Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2063,7 +2103,7 @@
         "1863695"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2093,7 +2133,7 @@
         "1882664"
       ],
       "firstSeen": "2026-12-31T08:28:17.993Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2125,7 +2165,7 @@
         "1845850"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2156,7 +2196,7 @@
         "1831784"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2187,7 +2227,7 @@
         "1856934"
       ],
       "firstSeen": "2026-12-12T15:58:41.097Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2218,7 +2258,7 @@
         "1845342"
       ],
       "firstSeen": "2026-12-07T10:24:45.661Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2251,7 +2291,7 @@
         "1907549"
       ],
       "firstSeen": "2027-01-01T08:49:59.806Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2282,7 +2322,7 @@
         "1870723"
       ],
       "firstSeen": "2026-12-19T06:49:53.705Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2314,7 +2354,7 @@
         "1876152"
       ],
       "firstSeen": "2026-12-22T07:51:51.527Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2346,7 +2386,7 @@
         "1865172"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2378,7 +2418,7 @@
         "1850966"
       ],
       "firstSeen": "2026-12-09T13:26:06.776Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2409,7 +2449,7 @@
         "1801661"
       ],
       "firstSeen": "2026-12-29T08:44:57.914Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2440,7 +2480,7 @@
         "1902420"
       ],
       "firstSeen": "2026-12-30T08:25:32.632Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2471,7 +2511,7 @@
         "1897001"
       ],
       "firstSeen": "2026-12-28T08:42:49.462Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2503,7 +2543,7 @@
         "1897019"
       ],
       "firstSeen": "2026-12-28T08:42:49.462Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2534,7 +2574,7 @@
         "1896967"
       ],
       "firstSeen": "2026-12-28T08:42:49.462Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2565,7 +2605,7 @@
         "1908207"
       ],
       "firstSeen": "2027-01-01T08:49:59.806Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2599,7 +2639,7 @@
         "1886554"
       ],
       "firstSeen": "2026-12-25T07:58:31.454Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2630,7 +2670,7 @@
         "1746846"
       ],
       "firstSeen": "2026-10-22T05:15:10.780Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2661,7 +2701,7 @@
         "1652247"
       ],
       "firstSeen": "2026-10-22T05:15:10.780Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2692,7 +2732,7 @@
         "1811349"
       ],
       "firstSeen": "2026-11-18T08:58:47.522Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2723,11 +2763,43 @@
         "1889876"
       ],
       "firstSeen": "2026-12-26T07:42:24.331Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon CodeStorm X is an online AI-powered Cybersecurity Open Innovation Hackathon, organised collaboratively by RANKUP Skills and CodeStorm. The hackathon aims to bring together students, developers, innovators, and cybersecurity enthusiasts to develop practical, innovative, and scalable solutions to real-world cybersecurity challenges using Artificial Intelligence. Participants will get an opportunity to identify real-world security problems, design solutions, and demonstrate their technical skills through a competitive project-building experience. Event Format Round 1: Idea and PPT Submission Participants must register individually or as…"
+    },
+    {
+      "id": "unstop:43d280ee88de",
+      "name": "DAWN 2027",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2027-01-18T18:30:00.000Z",
+      "end": "2027-01-18T18:30:00.000Z",
+      "deadline": "2027-01-18T18:30:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "STAMPERS",
+      "prize": "₹5,000 · ₹4,000",
+      "themes": [
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "url": "https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377",
+      "sourceUrl": "https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1909377"
+      ],
+      "firstSeen": "2027-01-02T08:15:38.408Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
+      "status": "active",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Join our official WhatsApp group for announcements, instructions and important updates. https://chat.whatsapp.com/GaMVf2eGgsY0oMplhFnW0E?s=cl&p=a&iam=2 This is an opportunity to challenge your thinking, showcase your technical abilities, collaborate with talented individuals and develop innovative solutions to real-world problems. Why Participate? Showcase your creativity and technical skills. Work on innovative ideas and practical solutions. Connect with fellow innovators. Experience competitive problem-solving. Gain recognition for your work. Present your ideas before an evaluation panel. Event Timeline: 17–18 January 2027: Round 1 20 January 2027: Registration starts 22 January 2027: Reg…"
     },
     {
       "id": "unstop:f724be495ac1",
@@ -2756,7 +2828,7 @@
         "1849847"
       ],
       "firstSeen": "2026-12-09T13:26:06.776Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2788,7 +2860,7 @@
         "1874821"
       ],
       "firstSeen": "2026-12-20T06:57:14.509Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2819,7 +2891,7 @@
         "1856898"
       ],
       "firstSeen": "2026-12-13T14:55:10.463Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2852,7 +2924,7 @@
         "1872189"
       ],
       "firstSeen": "2026-12-19T06:49:53.705Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2884,7 +2956,7 @@
         "1899726"
       ],
       "firstSeen": "2026-12-29T08:44:57.914Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2915,7 +2987,7 @@
         "1854921"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2945,7 +3017,7 @@
         "1879273"
       ],
       "firstSeen": "2026-12-22T07:51:51.527Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -2978,11 +3050,11 @@
         "1874819"
       ],
       "firstSeen": "2026-12-20T06:57:14.509Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
-      "description": "Join group to receive more info: https://chat.whatsapp.com/BNQmtaQkRyt8tqNovqCroQ Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Rewards and benefits: 100+ recipients across the hackathon Format: No.of Rounds: 3 Mode: Completely online Team size: 1–6 members Track: Agentic AI, Full Stack Development Rules: Participants must submit original work within the deadline and follow all event guidelines. Plagiarism, false information, or multiple submissions may result in disqualification. Eligibility: Open to students, developers, designers, and technol…"
+      "description": "Join group to receive more info: https://chat.whatsapp.com/Du2gZpXxLkt4W6RYYAund5?s=cl&p=i&iam=2 Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Rewards and benefits: 100+ recipients across the hackathon Format: No.of Rounds: 3 Mode: Completely online Team size: 1–6 members Track: Agentic AI, Full Stack Development Rules: Participants must submit original work within the deadline and follow all event guidelines. Plagiarism, false information, or multiple submissions may result in disqualification. Eligibility: Open to students, developers, designe…"
     },
     {
       "id": "unstop:366d608ab9f9",
@@ -3010,7 +3082,7 @@
         "1811016"
       ],
       "firstSeen": "2026-11-15T08:18:28.933Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3042,7 +3114,7 @@
         "1869009"
       ],
       "firstSeen": "2026-12-18T07:01:49.124Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3074,7 +3146,7 @@
         "1829531"
       ],
       "firstSeen": "2026-12-05T09:40:38.799Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3106,42 +3178,11 @@
         "1857389"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "ASSEMBLE. INNOVATE. CONQUER. A Flagship Hackathon by DEVENGERS Get ready for 12 hours of innovation, creativity, and coding! Inspired by the legendary AVENGERS universe, Hack Devengers 3.0 brings together developers, students, designers, and tech enthusiasts to turn their ideas into reality. This is a fully virtual, open-innovation hackathon with no predefined problem statements or technology restrictions. Choose any domain, identify a problem, and build your solution! EVENT DETAILS Date: 24 January 2027 Mode: Fully Virtual Duration: 12 Hours Submission Window: 10:00 AM – 10:00 PM IST Theme: Avengers Format: Open Innovation PRIZE POOL – ₹70,000 1st Prize: ₹40,000 2nd Prize: ₹20,000 3rd Priz…"
-    },
-    {
-      "id": "unstop:7bbbd04f1274",
-      "name": "DataQuest 2027",
-      "type": "hackathon",
-      "mode": "online",
-      "lane": "online",
-      "start": "2027-01-24T18:29:00.000Z",
-      "end": "2027-01-24T18:29:00.000Z",
-      "deadline": "2027-01-02T06:29:00.000Z",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "Indian Institute of Technology (IIT), Kharagpur",
-      "themes": [
-        "Applied AI",
-        "Data Science"
-      ],
-      "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
-      "sourceUrl": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1883713"
-      ],
-      "firstSeen": "2026-12-24T07:46:44.929Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
-      "status": "active",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "Step into the future, data warriors! Megalith 2027, IIT Kharagpur presents DataQuest 2027, an online data science and AI hackathon that challenges participants to design and build intelligent systems capable of reasoning over information and generating meaningful outputs. DataQuest 2027 focuses on applied AI, system design, and problem-solving using modern machine learning approaches. Event overview: DataQuest 2027 is the data science hackathon of Megalith 2027, IIT Kharagpur. It runs fully online: an AI readiness assessment, a session that introduces the problem statement, then a project submitted with a video. Reizend, the event’s AI Engineering Knowledge Partner, builds the problem state…"
     },
     {
       "id": "unstop:0275ec0fd9c8",
@@ -3168,42 +3209,11 @@
         "1886805"
       ],
       "firstSeen": "2026-12-24T07:46:44.929Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "MatruCare AI invites developers, innovators, programmers, and technology enthusiasts to participate in an exciting 36-Hour National-Level Online Hackathon 2027. This hackathon aims to bring together creative minds to transform innovative ideas into practical, technology-driven solutions. Participants will get an opportunity to demonstrate their technical expertise, collaborate with like-minded individuals, tackle real-world challenges, and develop impactful projects. Whether you are passionate about Artificial Intelligence, Web Development, IoT, Mobile Applications, or Open Source Technologies, this hackathon provides a platform to showcase your creativity and technical capabilities. Domain…"
-    },
-    {
-      "id": "unstop:3ebb1a35b187",
-      "name": "Beyond Tomorrow Summit Chapter 2",
-      "type": "hackathon",
-      "mode": "online",
-      "lane": "online",
-      "start": "2027-01-25T05:23:00.000Z",
-      "end": "2027-01-25T05:23:00.000Z",
-      "deadline": "2027-01-01T18:30:00.000Z",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "DataNovathon",
-      "prize": "$1,000 · $500",
-      "themes": [
-        "Quizzes & Treasure Hunt"
-      ],
-      "url": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
-      "sourceUrl": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1874525"
-      ],
-      "firstSeen": "2026-12-24T07:46:44.929Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
-      "status": "active",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "Innovate Beyond Boundaries. Build What Comes Next. (website - https://beyondtomorrowsummit.com/) Beyond Tomorrow Summit – Chapter 02 is a global innovation challenge that brings together students, working professionals, developers, engineers, researchers, entrepreneurs, and technology enthusiasts to develop innovative solutions to real-world problems. The competition provides participants with an opportunity to showcase their technical capabilities, creativity, problem-solving skills, and ability to build practical, scalable solutions across emerging technology domains. The event will be conducted online and welcomes participants from across the world. Eligibility Criteria Open to students,…"
     },
     {
       "id": "unstop:fdf73233f78d",
@@ -3213,7 +3223,7 @@
       "lane": "online",
       "start": "2027-01-26T16:29:00.000Z",
       "end": "2027-01-26T16:29:00.000Z",
-      "deadline": "2027-01-19T18:30:00.000Z",
+      "deadline": "2027-01-24T18:29:00.000Z",
       "cost": "free",
       "costLabel": "Free",
       "host": "Knownshare",
@@ -3230,7 +3240,7 @@
         "1899652"
       ],
       "firstSeen": "2027-01-01T08:49:59.806Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3262,7 +3272,7 @@
         "1881178"
       ],
       "firstSeen": "2026-12-23T07:43:30.974Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3294,11 +3304,11 @@
         "1870113"
       ],
       "firstSeen": "2026-12-18T07:01:49.124Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
-      "description": "Join group to receive more info: https://chat.whatsapp.com/IYDYt1OdqV6I6geOlV3Sea Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary omain Every eligible participant: Verifiable digital certificate Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon Mode: Completely online Team size: 1–4 members Tracks: Agentic AI, Full-Stack Product Engineering Rules Participants must submit original work within the deadline and follow all event guidelines. Plagiarism, false information or multiple submi…"
+      "description": "Join group to receive more info: https://chat.whatsapp.com/BZFpKyU33GUJJB8rRfmcSc?s=cl&p=i&iam=2 Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary omain Every eligible participant: Verifiable digital certificate Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon Mode: Completely online Team size: 1–4 members Tracks: Agentic AI, Full-Stack Product Engineering Rules Participants must submit original work within the deadline and follow all event guidelines. Plagiarism, false information or…"
     },
     {
       "id": "unstop:f99bdbc49b22",
@@ -3326,7 +3336,7 @@
         "1840412"
       ],
       "firstSeen": "2026-12-02T23:15:37.043Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3359,11 +3369,11 @@
         "1868247"
       ],
       "firstSeen": "2026-12-18T07:01:49.124Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
-      "description": "About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team size: 1–4 members Tracks: Agentic AI A participant must complete the hackathon and make a valid final submission to receive a verifiable digital certificate."
+      "description": "Join the group for more info: https://chat.whatsapp.com/Imx9fcanK5HJorGsNnWOFz?s=cl&p=i&iam=2 About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team size: 1–4 members Tracks: Agentic AI A participant must complete the hackathon and make a valid final submission to receive a verifiable digital certificate."
     },
     {
       "id": "unstop:0c54674c2d83",
@@ -3391,7 +3401,7 @@
         "1874279"
       ],
       "firstSeen": "2026-12-20T06:57:14.509Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3422,7 +3432,7 @@
         "1907017"
       ],
       "firstSeen": "2027-01-01T08:49:59.806Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3452,7 +3462,7 @@
         "1888781"
       ],
       "firstSeen": "2026-12-26T07:42:24.331Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3483,7 +3493,7 @@
         "1887116"
       ],
       "firstSeen": "2026-12-25T07:58:31.454Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3515,11 +3525,11 @@
         "1881636"
       ],
       "firstSeen": "2026-12-23T07:43:30.974Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
-      "description": "Join group to receive more info: https://chat.whatsapp.com/G8k6zXcM5JPASZdabCFxM7 Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary omain Every eligible participant: Verifiable digital certificate Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon Mode: Completely online Team size: 1–4 members Tracks: Agentic AI, Full-Stack Product Engineering Rules Participants must submit original work within the deadline and follow all event guidelines. Plagiarism, false information or multiple submi…"
+      "description": "Join group to receive more info: https://chat.whatsapp.com/IVaRmw5mw3i2PLEtiRd2wM?s=cl&p=i&iam=2 Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary omain Every eligible participant: Verifiable digital certificate Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon Mode: Completely online Team size: 1–4 members Tracks: Agentic AI, Full-Stack Product Engineering Rules Participants must submit original work within the deadline and follow all event guidelines. Plagiarism, false information or…"
     },
     {
       "id": "unstop:f4bc0541adf1",
@@ -3545,7 +3555,7 @@
         "1853268"
       ],
       "firstSeen": "2026-12-10T15:53:07.458Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3577,7 +3587,7 @@
         "1759619"
       ],
       "firstSeen": "2026-11-02T08:05:34.343Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3609,11 +3619,42 @@
         "1888373"
       ],
       "firstSeen": "2026-12-25T07:58:31.454Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "0xTi CTF 2027 is an inter-college Capture The Flag competition designed to challenge participants' practical cybersecurity knowledge, analytical thinking, and problem-solving abilities. Participants will compete in teams to solve a wide range of cybersecurity challenges involving web exploitation, reverse engineering, digital forensics, binary exploitation, and more. THE REGISTRATIONS WILL ONLY BE ACCEPTED IF REGISTERESD IN TITANIUM 2027 OFFICIAL WEBSITE!! CHECK OUT THE WEBSITE: https://titaniumfest.com/ Register here: https://titaniumfest.com/events/169 The competition consists of two intense 24-hour rounds: Prelims: Online CTF qualifying round. Finals: Offline CTF at Rajalakshmi Engineeri…"
+    },
+    {
+      "id": "unstop:263999cdb714",
+      "name": "National Space Hackathon 2027",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2027-01-31T09:24:00.000Z",
+      "end": "2027-01-31T09:24:00.000Z",
+      "deadline": "2027-01-14T18:30:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Indian Institute of Technology (IIT), Delhi",
+      "themes": [
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "url": "https://unstop.com/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340",
+      "sourceUrl": "https://unstop.com/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1909340"
+      ],
+      "firstSeen": "2027-01-02T08:15:38.408Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
+      "status": "active",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "The National Space Hackathon 2027, organised by Tryst, IIT Delhi, in collaboration with the Indian Space Research Organisation (ISRO), is a premier national-level competition that brings together innovative minds to tackle real-world challenges in space exploration. This is more than just a coding competition - it is an opportunity to think like space engineers, mission planners and innovators, working on complex challenges inspired by human spaceflight and orbital operations. Participants will get the opportunity to apply their engineering, programming, analytical and problem-solving skills to develop solutions with potential real-world applications in future space missions. The problem st…"
     },
     {
       "id": "unstop:cc9532df365f",
@@ -3639,7 +3680,7 @@
         "1820870"
       ],
       "firstSeen": "2026-11-22T08:39:50.096Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3669,7 +3710,7 @@
         "1841253"
       ],
       "firstSeen": "2026-12-04T02:27:06.128Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3702,11 +3743,11 @@
         "1874736"
       ],
       "firstSeen": "2026-12-20T06:57:14.509Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
-      "description": "About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary Domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team size: 1–4 members Tracks: Agentic AI"
+      "description": "Join the group for more info: https://chat.whatsapp.com/KCnLEqUZKrP2xAcOdwOJXS?s=cl&p=i&iam=2 About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary Domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team size: 1–4 members Tracks: Agentic AI"
     },
     {
       "id": "unstop:0760e4c353d1",
@@ -3734,7 +3775,7 @@
         "1842258"
       ],
       "firstSeen": "2026-12-29T08:44:57.914Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3765,7 +3806,7 @@
         "1730263"
       ],
       "firstSeen": "2026-11-07T07:40:22.685Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3801,7 +3842,7 @@
         "1868952"
       ],
       "firstSeen": "2026-12-17T07:40:30.059Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3837,7 +3878,7 @@
         "1746233"
       ],
       "firstSeen": "2026-11-09T08:33:38.473Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3873,7 +3914,7 @@
         "1746142"
       ],
       "firstSeen": "2026-11-09T08:33:38.473Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3909,7 +3950,7 @@
         "1746234"
       ],
       "firstSeen": "2026-11-09T08:33:38.473Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3945,7 +3986,7 @@
         "1746232"
       ],
       "firstSeen": "2026-11-09T08:33:38.473Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -3981,7 +4022,7 @@
         "1730325"
       ],
       "firstSeen": "2026-12-08T12:16:06.255Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4016,7 +4057,7 @@
         "1745935"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4052,7 +4093,7 @@
         "1868505"
       ],
       "firstSeen": "2026-12-17T07:40:30.059Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4088,7 +4129,7 @@
         "1831394"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4124,7 +4165,7 @@
         "1831393"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4160,7 +4201,7 @@
         "1831390"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4195,7 +4236,7 @@
         "1831389"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4230,7 +4271,7 @@
         "1831381"
       ],
       "firstSeen": "2026-11-28T09:18:52.294Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4266,7 +4307,7 @@
         "1735451"
       ],
       "firstSeen": "2026-11-09T08:33:38.473Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4296,7 +4337,7 @@
         "1877113"
       ],
       "firstSeen": "2026-12-22T07:51:51.527Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4333,7 +4374,7 @@
         "1881125"
       ],
       "firstSeen": "2026-12-23T07:43:30.974Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4369,11 +4410,42 @@
         "1848744"
       ],
       "firstSeen": "2026-12-08T12:16:06.255Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "Get ready for Code Kombat , the flagship competitive programming contest of D&sup3; Fest 2026-27 , hosted by the Tech Society, IIIT Bhubaneswar. Inspired by the ICPC format, Code Kombat brings together problem-solving enthusiasts to compete in a challenging environment that tests algorithmic thinking, teamwork, and coding skills. The competition will consist of two rounds: an online preliminary round followed by an offline final round at IIIT Bhubaneswar. Whether you're an aspiring competitive programmer or an experienced problem solver, Code Kombat is your opportunity to put your skills to the test. Timeline Preliminary Round: Online | 16 January 2027 Final Round: Offline (IIIT Bhubaneswar…"
+    },
+    {
+      "id": "unstop:546b76b14ca4",
+      "name": "DevSprint India Hackathon",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2027-02-07T18:29:00.000Z",
+      "end": "2027-02-07T18:29:00.000Z",
+      "deadline": "2027-02-06T18:29:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "DevHarbour",
+      "prize": "₹5,000 · ₹2,000",
+      "themes": [
+        "Software Development"
+      ],
+      "url": "https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905",
+      "sourceUrl": "https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1893905"
+      ],
+      "firstSeen": "2026-12-27T07:40:14.337Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
+      "status": "active",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "· DevSprint India Hackathon 7 February 2027 · Online · Individual · Free entry Choose one problem, build a working prototype and show how it solves a real need. Students, developers and tech enthusiasts can enter using any technology stack. Join the DevSprint WhatsApp community — mandatory for all participants. We’ll share instructions, problem statements and any changes to the schedule, rules or rewards in the group. Essential updates will also appear on Unstop. Schedule · All times in IST 6 February, 11:59 PM — Registration closes on Unstop. 7 February, 12:00 AM — Problem statements go live on Unstop and development begins. 7 February, 11:59 PM — Submit your project on Unstop. Results wil…"
     },
     {
       "id": "unstop:c9b0a8b0af88",
@@ -4400,7 +4472,7 @@
         "1898100"
       ],
       "firstSeen": "2026-12-29T08:44:57.914Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4431,7 +4503,7 @@
         "1817757"
       ],
       "firstSeen": "2026-11-19T09:18:03.176Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4462,7 +4534,7 @@
         "1863062"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4476,7 +4548,7 @@
       "lane": "online",
       "start": "2027-02-12T18:29:00.000Z",
       "end": "2027-02-12T18:29:00.000Z",
-      "deadline": "2027-02-04T18:29:00.000Z",
+      "deadline": "2027-02-04T18:29:19.000Z",
       "cost": "free",
       "costLabel": "Free",
       "host": "Campus Code",
@@ -4493,7 +4565,7 @@
         "1905771"
       ],
       "firstSeen": "2027-01-01T08:49:59.806Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4523,42 +4595,11 @@
         "1868404"
       ],
       "firstSeen": "2026-12-23T07:43:30.974Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "NeuraMorphix HackForge 2.0 is a five-day online hackathon bringing together creative minds, developers, and innovators to build technology-driven solutions for real-world challenges. Event Details Dates: 10–14 February 2027 Duration: 5 Days Mode: Online Registration: Free Team Size: 2–5 members Prize Pool: To Be Announced Rules & Guidelines Participants can register individually or in teams of up to 2 members. Each team must develop and submit an original project during the hackathon. Projects must address the announced themes or problem statements. Use of AI tools and open-source technologies is permitted, provided participants understand and can explain their work. Plagiarism, copied subm…"
-    },
-    {
-      "id": "unstop:1aee95018ed3",
-      "name": "DevSprint India Hackathon",
-      "type": "hackathon",
-      "mode": "online",
-      "lane": "online",
-      "start": "2027-02-14T18:30:00.000Z",
-      "end": "2027-02-14T18:30:00.000Z",
-      "deadline": "2027-02-05T18:30:00.000Z",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "DevHarbour",
-      "prize": "₹5,000 · ₹2,000",
-      "themes": [
-        "Software Development"
-      ],
-      "url": "https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905",
-      "sourceUrl": "https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1893905"
-      ],
-      "firstSeen": "2026-12-27T07:40:14.337Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
-      "status": "active",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "An independent, community-led hackathon Organised by Onion Air, with community support from DevHarbour, DevSprint India is a online hackathon celebrating innovation, creativity and real-world problem-solving. This is an independent educational and skill-development initiative, not a government or university-affiliated event. Event Details: • Hackathon : 7 February 2027 • Problem statements : 6 February, 8 PM IST • Mode : Online • Registration fee : ₹0 • Participation : Individual • Eligibility : Students, developers & tech enthusiasts • Tech stack : Open to all The development window, submission deadline and results schedule will be announced on the event listing before the competition begi…"
     },
     {
       "id": "devfolio:30b74e086c2c",
@@ -4585,7 +4626,7 @@
         "77e6c4f6d9d54ce6beb8da79fd86f784"
       ],
       "firstSeen": "2026-12-19T06:49:53.705Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4616,7 +4657,7 @@
         "1870719"
       ],
       "firstSeen": "2026-12-18T07:01:49.124Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4646,7 +4687,7 @@
         "1846518"
       ],
       "firstSeen": "2026-12-07T10:24:45.661Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4677,7 +4718,7 @@
         "1877958"
       ],
       "firstSeen": "2026-12-24T07:46:44.929Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4707,7 +4748,7 @@
         "1853976"
       ],
       "firstSeen": "2026-12-10T15:53:07.458Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4738,7 +4779,7 @@
         "1847928"
       ],
       "firstSeen": "2026-12-08T12:16:06.255Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4769,43 +4810,11 @@
         "1854313"
       ],
       "firstSeen": "2026-12-11T16:59:49.788Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
       "description": "About The Opportunity: Big-O Battle is the System Design and Backend Optimization Hackathon under Prometeo 2027, the seventh installment of IIT Jodhpur's National Technical and Entrepreneurial Festival. The competition challenges teams to architect, implement, and optimize scalable, fault-tolerant, and low-latency systems rather than focusing on frontend aesthetics. Eligibility And Team Formation: Eligibility: Open to all undergraduate and postgraduate students across India. Team Size: 1 to 3 members. Inter-College Team Members: Allowed. Inter-Specialization Team Members: Allowed. Event Format And Structure: Mode: Online. Total Duration: 1 Day (1-day time limit for Round 1 and Round 2). Num…"
-    },
-    {
-      "id": "unstop:699340729835",
-      "name": "Navonmesh 27",
-      "type": "hackathon",
-      "mode": "online",
-      "lane": "online",
-      "start": "2027-02-27T12:30:00.000Z",
-      "end": "2027-02-27T12:30:00.000Z",
-      "deadline": "2027-02-26T18:30:00.000Z",
-      "cost": "free",
-      "costLabel": "Free",
-      "host": "MES Institute of Management & Career Courses (IMCC), Pune",
-      "prize": "₹1,25,000 · ₹75,000",
-      "themes": [
-        "Applied Research",
-        "Software Development"
-      ],
-      "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
-      "sourceUrl": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
-      "sources": [
-        "unstop"
-      ],
-      "sourceIds": [
-        "1906321"
-      ],
-      "firstSeen": "2027-01-01T08:49:59.806Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
-      "status": "active",
-      "manual": false,
-      "linkStatus": "ok",
-      "description": "Navonmesh 2027 is a 24-hour National-Level Hackathon organized by Maharashtra Education Society’s Institute of Management and Career Courses (IMCC), Pune (Autonomous). The hackathon aims to foster innovation, problem-solving, teamwork, and real-world application of technology among students across India. The event will be conducted in 3 rounds , starting with an online idea submission round , followed by a 24-hour on-ground hackathon , and concluding with a Grand Finale for shortlisted teams. Registration & Fees Round 1 (Online Idea Submission): Entry Fee:No Fees Round 2 (On-Ground Hackathon – Shortlisted Teams Only): Participation Fee: ₹500 (exclusive applicable taxes) per team Fees once p…"
     },
     {
       "id": "unstop:1eabce64d316",
@@ -4832,7 +4841,7 @@
         "1859718"
       ],
       "firstSeen": "2026-12-13T14:55:10.463Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4863,7 +4872,7 @@
         "1860418"
       ],
       "firstSeen": "2026-12-15T20:48:34.213Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4895,7 +4904,7 @@
         "1891199"
       ],
       "firstSeen": "2026-12-27T07:40:14.337Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4927,7 +4936,7 @@
         "1889873"
       ],
       "firstSeen": "2026-12-26T07:42:24.331Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4959,7 +4968,7 @@
         "1802090"
       ],
       "firstSeen": "2026-12-01T17:58:12.249Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -4991,7 +5000,7 @@
         "1799800"
       ],
       "firstSeen": "2026-12-05T09:40:38.799Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -5023,7 +5032,7 @@
         "1799765"
       ],
       "firstSeen": "2026-12-06T09:21:28.295Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -5055,7 +5064,7 @@
         "1799762"
       ],
       "firstSeen": "2026-12-05T09:40:38.799Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -5087,7 +5096,7 @@
         "1853486"
       ],
       "firstSeen": "2026-12-25T07:58:31.454Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -5116,7 +5125,7 @@
         "e918b5a561cb49d6a088e718a2a87191"
       ],
       "firstSeen": "2026-12-28T08:42:49.462Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -5147,7 +5156,7 @@
         "1814354"
       ],
       "firstSeen": "2027-01-01T08:49:59.806Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -5179,7 +5188,7 @@
         "1896177"
       ],
       "firstSeen": "2026-12-29T08:44:57.914Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -5210,7 +5219,7 @@
         "1897033"
       ],
       "firstSeen": "2026-12-28T08:42:49.462Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -5242,7 +5251,7 @@
         "1897053"
       ],
       "firstSeen": "2026-12-29T08:44:57.914Z",
-      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "lastVerified": "2027-01-02T08:16:14.239Z",
       "status": "active",
       "manual": false,
       "linkStatus": "ok",
@@ -6455,6 +6464,72 @@
       "archiveNote": "Registration closed"
     },
     {
+      "id": "unstop:3ebb1a35b187",
+      "name": "Beyond Tomorrow Summit Chapter 2",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2027-01-25T05:23:00.000Z",
+      "end": "2027-01-25T05:23:00.000Z",
+      "deadline": "2027-01-01T18:30:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "DataNovathon",
+      "prize": "$1,000 · $500",
+      "themes": [
+        "Quizzes & Treasure Hunt"
+      ],
+      "url": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
+      "sourceUrl": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1874525"
+      ],
+      "firstSeen": "2026-12-24T07:46:44.929Z",
+      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "status": "closed",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Innovate Beyond Boundaries. Build What Comes Next. (website - https://beyondtomorrowsummit.com/) Beyond Tomorrow Summit – Chapter 02 is a global innovation challenge that brings together students, working professionals, developers, engineers, researchers, entrepreneurs, and technology enthusiasts to develop innovative solutions to real-world problems. The competition provides participants with an opportunity to showcase their technical capabilities, creativity, problem-solving skills, and ability to build practical, scalable solutions across emerging technology domains. The event will be conducted online and welcomes participants from across the world. Eligibility Criteria Open to students,…",
+      "stale": false,
+      "archiveNote": "Registration closed"
+    },
+    {
+      "id": "unstop:7bbbd04f1274",
+      "name": "DataQuest 2027",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2027-01-24T18:29:00.000Z",
+      "end": "2027-01-24T18:29:00.000Z",
+      "deadline": "2027-01-02T06:29:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Indian Institute of Technology (IIT), Kharagpur",
+      "themes": [
+        "Applied AI",
+        "Data Science"
+      ],
+      "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
+      "sourceUrl": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1883713"
+      ],
+      "firstSeen": "2026-12-24T07:46:44.929Z",
+      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "status": "closed",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Step into the future, data warriors! Megalith 2027, IIT Kharagpur presents DataQuest 2027, an online data science and AI hackathon that challenges participants to design and build intelligent systems capable of reasoning over information and generating meaningful outputs. DataQuest 2027 focuses on applied AI, system design, and problem-solving using modern machine learning approaches. Event overview: DataQuest 2027 is the data science hackathon of Megalith 2027, IIT Kharagpur. It runs fully online: an AI readiness assessment, a session that introduces the problem statement, then a project submitted with a video. Reizend, the event’s AI Engineering Knowledge Partner, builds the problem state…",
+      "stale": false,
+      "archiveNote": "Registration closed"
+    },
+    {
       "id": "unstop:d23fedf29cb0",
       "name": "Quasar 5.0: 36-Hour International Hackathon",
       "type": "hackathon",
@@ -7276,6 +7351,45 @@
       "archiveNote": "Registration closed"
     },
     {
+      "id": "unstop:5a970c80c134",
+      "name": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
+      "type": "hackathon",
+      "mode": "hybrid",
+      "lane": "maharashtra",
+      "start": "2027-01-08T06:24:53.000Z",
+      "end": "2027-01-08T06:24:53.000Z",
+      "deadline": "2027-01-08T06:24:53.000Z",
+      "city": "Navi Mumbai",
+      "venue": "Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+      "prize": "₹8,000 · ₹4,000",
+      "themes": [
+        "Machine Learning Engineering",
+        "Data Science"
+      ],
+      "url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
+      "sourceUrl": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1880095"
+      ],
+      "firstSeen": "2026-12-24T07:46:44.929Z",
+      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "status": "delisted",
+      "travelNote": "Check if round 1 is online",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Neural Vault is a Machine Learning-based black-box predictive modelling competition where teams of two participants will be challenged to analyse an unfamiliar dataset and develop models capable of generating accurate predictions. Participants will work with the provided data, uncover hidden patterns, perform preprocessing and feature engineering, and build and optimise suitable Machine Learning models. The competition will evaluate participants' ability to develop effective predictive solutions, with their submissions assessed against a hidden test dataset that will remain inaccessible throughout the challenge. It will provide a platform to demonstrate analytical thinking, technical profic…",
+      "stale": false,
+      "archiveNote": "No longer listed at the source"
+    },
+    {
       "id": "unstop:d31f615af2fd",
       "name": "MeetAndHack Hackathon",
       "type": "hackathon",
@@ -7986,6 +8100,40 @@
       "description": "Join the WhatsApp group: https://chat.whatsapp.com/KEm7HeMna8W7JZTOBzHUPm About: OpenVerse '26 is a national online hackathon by CampusCode. Open innovation - teams choose their own real-world problem to solve; any working software qualifies (website/web app, mobile app, AI/ML tool, desktop app, API, automation). Registrations on Unstop; teams, rounds, submissions and judging happen on the CampusCode portal (campuscode.co.in). Team size: 1 to 4 members. Solo participation allowed; inter-college teams allowed. Registration window: Saturday 21 November 2026 to Thursday 24 December 2026. Rounds (only shortlisted teams advance each round): Round 1 - Idea: Thu 24 Dec to Sat 26 Dec 2026. Teams su…",
       "stale": false,
       "archiveNote": "Registration closed"
+    },
+    {
+      "id": "unstop:aabbb7697208",
+      "name": "Inner Circle Hack '26",
+      "type": "hackathon",
+      "mode": "online",
+      "lane": "online",
+      "start": "2027-01-01T18:15:00.000Z",
+      "end": "2027-01-01T18:15:00.000Z",
+      "deadline": "2027-01-01T18:15:00.000Z",
+      "cost": "free",
+      "costLabel": "Free",
+      "host": "Jaypee Institute of Information Technology (JIIT), Noida",
+      "prize": "Winning teams",
+      "themes": [
+        "Software Development",
+        "Quizzes & Treasure Hunt"
+      ],
+      "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
+      "sourceUrl": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
+      "sources": [
+        "unstop"
+      ],
+      "sourceIds": [
+        "1871073"
+      ],
+      "firstSeen": "2026-12-19T06:49:53.705Z",
+      "lastVerified": "2027-01-01T08:50:33.296Z",
+      "status": "archived",
+      "manual": false,
+      "linkStatus": "ok",
+      "description": "Inner Circle Hack '26 Organised by JODC, with partner communities CICE & GDG 128 Inner Circle Hack '26 is an online, invite-only hackathon organised by the JIIT Open-Source Developers' Circle (JODC). Build anything over the winter break, ship it as real open source, and get it reviewed by the club. Eligibility Invite-only. Teams of 1 to 3 members. Every team needs at least 1 member from JODC, CICE, or GDG 128. This will be verified during judging using enrollment numbers. A club member can be part of only one team. How It Works (Single Round) Register your team and submit your project in the Project Submission section before the deadline. You can edit your submission anytime until the deadl…",
+      "stale": false,
+      "archiveNote": "Past event"
     },
     {
       "id": "unstop:16b58b4f77c6",
